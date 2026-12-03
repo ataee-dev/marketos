@@ -2,8 +2,8 @@
   "group": "imported",
   "label": "خودروهای وارداتی",
   "url": "https://www.iranjib.ir/showgroup/46/",
-  "updated": "2026-12-02T01:43:54.649Z",
-  "updatedTehran": "۱۴۰۵/۹/۱۱, ۱:۴۳:۵۴",
+  "updated": "2026-12-03T06:40:17.278Z",
+  "updatedTehran": "۱۴۰۵/۹/۱۲, ۶:۴۰:۱۷",
   "count": 141,
   "withUrl": 1,
   "error": null,
@@ -308,12 +308,12 @@
       "category": "چانگان - CHangan",
       "group": "imported",
       "url": null,
-      "priceMarket": 104000000000,
+      "priceMarket": 105000000000,
       "priceFactory": 105150000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۰,۴۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۰,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۰,۵۱۵,۰۰۰,۰۰۰"
     },
     {
@@ -462,12 +462,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 98300000000,
+      "priceMarket": 97800000000,
       "priceFactory": 91000000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۹,۸۳۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۹,۷۸۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۹,۱۰۰,۰۰۰,۰۰۰"
     },
     {
@@ -476,12 +476,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 110000000000,
+      "priceMarket": 109000000000,
       "priceFactory": 100000000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۱,۰۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۰,۹۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۰,۰۰۰,۰۰۰,۰۰۰"
     },
     {
@@ -588,12 +588,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 250000000000,
+      "priceMarket": 255000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۲۵,۰۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۲۵,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     },
     {
@@ -658,12 +658,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 124000000000,
+      "priceMarket": 123000000000,
       "priceFactory": 103800000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۲,۴۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۲,۳۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۰,۳۸۰,۰۰۰,۰۰۰"
     },
     {
@@ -1316,12 +1316,12 @@
       "category": "فولکس‌واگن - Volkswagen",
       "group": "imported",
       "url": null,
-      "priceMarket": 132000000000,
+      "priceMarket": 130000000000,
       "priceFactory": 63000000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۳,۲۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۳,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۳۰۰,۰۰۰,۰۰۰"
     },
     {
@@ -1359,12 +1359,12 @@
       "group": "imported",
       "url": null,
       "priceMarket": 134000000000,
-      "priceFactory": 115000000000,
+      "priceFactory": 133000000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۴۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱,۵۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۳,۳۰۰,۰۰۰,۰۰۰"
     },
     {
       "id": "تیانا",
@@ -1372,13 +1372,13 @@
       "category": "نیسان - Nissan",
       "group": "imported",
       "url": null,
-      "priceMarket": 183000000000,
-      "priceFactory": 116000000000,
+      "priceMarket": 180000000000,
+      "priceFactory": 148000000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۸,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱,۶۰۰,۰۰۰,۰۰۰"
+      "rawPriceMarket": "۱۸,۰۰۰,۰۰۰,۰۰۰",
+      "rawPriceFactory": "۱۴,۸۰۰,۰۰۰,۰۰۰"
     },
     {
       "id": "سیلفی-آمیتیس",
@@ -1890,12 +1890,12 @@
       "category": "بی‌وای‌دی - BYD",
       "group": "imported",
       "url": null,
-      "priceMarket": 82500000000,
+      "priceMarket": 86500000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۸,۲۵۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۸,۶۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     },
     {
@@ -1974,12 +1974,12 @@
       "category": "بی‌وای‌دی - BYD",
       "group": "imported",
       "url": null,
-      "priceMarket": 156800000000,
+      "priceMarket": 157500000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۵,۶۸۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۵,۷۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     }
   ]
