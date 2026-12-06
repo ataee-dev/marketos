@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-06T15:26:04.601Z",
-  "updatedTehran": "۱۴۰۵/۹/۱۵, ۱۵:۲۶:۰۴",
+  "updated": "2026-12-06T23:59:52.911Z",
+  "updatedTehran": "۱۴۰۵/۹/۱۵, ۲۳:۵۹:۵۲",
   "source": "iranjib.ir",
   "currency": "rial",
   "stats": {
-    "total": 249,
-    "available": 179,
+    "total": 250,
+    "available": 178,
     "unavailable": 19,
-    "comingSoon": 12,
+    "comingSoon": 14,
     "discontinued": 39,
-    "withUrl": 55,
+    "withUrl": 56,
     "groups": 2,
     "successGroups": 2
   },
@@ -20,11 +20,11 @@
       "url": "https://www.iranjib.ir/showgroup/45/",
       "icon": "car",
       "color": "green",
-      "count": 106,
-      "withUrl": 54,
+      "count": 107,
+      "withUrl": 55,
       "success": true,
       "error": null,
-      "duration": 1.6
+      "duration": 1.4
     },
     {
       "key": "imported",
@@ -36,7 +36,7 @@
       "withUrl": 1,
       "success": true,
       "error": null,
-      "duration": 1.7
+      "duration": 1.6
     }
   ],
   "categories": [
@@ -77,12 +77,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140865/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%88%D8%A7%D9%86%D8%AA-%D8%A2%D8%B1%DB%8C%D8%B3%D8%A7%D9%86-2-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 22830000000,
-      "priceFactory": 20264000000,
-      "change": 30000000,
-      "changePercent": 0.13,
+      "priceFactory": 21810000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۲۸۳,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۰۲۶,۴۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۱۸۱,۰۰۰,۰۰۰"
     },
     {
       "id": "وانت-آریسان-مانیتور",
@@ -91,12 +91,12 @@
       "group": "domestic",
       "url": null,
       "priceMarket": 23350000000,
-      "priceFactory": 20500000000,
-      "change": -50000000,
-      "changePercent": -0.21,
+      "priceFactory": 22110000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۳۳۵,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۰۵۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۲۱۱,۰۰۰,۰۰۰"
     },
     {
       "id": "سورن-TU5P",
@@ -105,12 +105,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/143500/%D8%B3%D9%85%D9%86%D8%AF-%D8%B3%D9%88%D8%B1%D9%86-%D8%A8%D8%A7-%D9%85%D9%88%D8%AA%D9%88%D8%B1-TU5P-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%A2%DB%8C%D8%AF-+-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA/",
       "priceMarket": 34550000000,
-      "priceFactory": 19313700000,
-      "change": 50000000,
-      "changePercent": 0.14,
+      "priceFactory": 23810000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۴۵۵,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۹۳۱,۳۷۰,۰۰۰"
+      "rawPriceFactory": "۲,۳۸۱,۰۰۰,۰۰۰"
     },
     {
       "id": "سورن-XU7P-رینگ-فولادی",
@@ -119,12 +119,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140866/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-XU7P-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 27800000000,
-      "priceFactory": 17250000000,
-      "change": 430000000,
-      "changePercent": 1.57,
-      "status": "available",
+      "priceFactory": null,
+      "change": 0,
+      "changePercent": 0,
+      "status": "coming-soon",
       "rawPriceMarket": "۲,۷۸۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۷۲۵,۰۰۰,۰۰۰"
+      "rawPriceFactory": "به زودی"
     },
     {
       "id": "سورن-XU7P",
@@ -134,8 +134,8 @@
       "url": null,
       "priceMarket": 28400000000,
       "priceFactory": null,
-      "change": 400000000,
-      "changePercent": 1.43,
+      "change": 0,
+      "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۲,۸۴۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "به زودی"
@@ -147,12 +147,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140867/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 36000000000,
-      "priceFactory": 19241000000,
-      "change": 300000000,
-      "changePercent": 0.84,
+      "priceFactory": 24580000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۶۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۹۲۴,۱۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۴۵۸,۰۰۰,۰۰۰"
     },
     {
       "id": "سورن-پلاس-دوگانه-سوز-کپسول-بزرگ",
@@ -162,8 +162,8 @@
       "url": "https://www.iranjib.ir/shownews/140867/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 37500000000,
       "priceFactory": null,
-      "change": 400000000,
-      "changePercent": 1.08,
+      "change": 0,
+      "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۳,۷۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "به زودی"
@@ -175,12 +175,12 @@
       "group": "domestic",
       "url": null,
       "priceMarket": 35800000000,
-      "priceFactory": 20826000000,
-      "change": 200000000,
-      "changePercent": 0.56,
+      "priceFactory": 29440000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۵۸۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۰۸۲,۶۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۹۴۴,۰۰۰,۰۰۰"
     },
     {
       "id": "دنا-پلاس-MT6",
@@ -189,12 +189,12 @@
       "group": "domestic",
       "url": null,
       "priceMarket": 36580000000,
-      "priceFactory": 21727000000,
-      "change": 330000000,
-      "changePercent": 0.91,
+      "priceFactory": 30150000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۶۵۸,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۱۷۲,۷۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۰۱۵,۰۰۰,۰۰۰"
     },
     {
       "id": "دنا-پلاس-اتوماتیک",
@@ -203,12 +203,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140864/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A2%D9%BE%D8%B4%D9%86%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 48050000000,
-      "priceFactory": 26110000000,
-      "change": 50000000,
-      "changePercent": 0.1,
+      "priceFactory": 36760000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴,۸۰۵,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۶۱۱,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۶۷۶,۰۰۰,۰۰۰"
     },
     {
       "id": "پژو-207-موتور-TU3",
@@ -217,12 +217,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140868/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU3-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 28800000000,
-      "priceFactory": 17400000000,
+      "priceFactory": null,
       "change": 0,
       "changePercent": 0,
-      "status": "available",
+      "status": "discontinued",
       "rawPriceMarket": "۲,۸۸۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۷۴۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "توقف تولید"
     },
     {
       "id": "پژو-207-دنده-ای-هیدرولیک",
@@ -231,12 +231,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140869/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9)/",
       "priceMarket": 32110000000,
-      "priceFactory": 17920000000,
-      "change": 510000000,
-      "changePercent": 1.61,
-      "status": "available",
+      "priceFactory": null,
+      "change": 0,
+      "changePercent": 0,
+      "status": "discontinued",
       "rawPriceMarket": "۳,۲۱۱,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۷۹۲,۰۰۰,۰۰۰"
+      "rawPriceFactory": "توقف تولید"
     },
     {
       "id": "پژو-207-دنده-ای-برقی",
@@ -245,12 +245,12 @@
       "group": "domestic",
       "url": null,
       "priceMarket": 34130000000,
-      "priceFactory": 18477000000,
-      "change": -170000000,
-      "changePercent": -0.5,
+      "priceFactory": 25710000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۴۱۳,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۸۴۷,۷۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۵۷۱,۰۰۰,۰۰۰"
     },
     {
       "id": "پژو-207-دنده-ای-پانوراما-رینگ-فولادی",
@@ -259,12 +259,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140870/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%BE%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7)/",
       "priceMarket": 37200000000,
-      "priceFactory": 19210000000,
+      "priceFactory": 26690000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۷۲۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۹۲۱,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۶۶۹,۰۰۰,۰۰۰"
     },
     {
       "id": "پژو-207-دنده-ای-پانوراما",
@@ -273,12 +273,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140870/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%BE%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7)/",
       "priceMarket": 38200000000,
-      "priceFactory": 19670000000,
-      "change": 300000000,
-      "changePercent": 0.79,
+      "priceFactory": 27030000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۸۲۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۹۶۷,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۷۰۳,۰۰۰,۰۰۰"
     },
     {
       "id": "پژو-207-اتوماتیک",
@@ -287,12 +287,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140871/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D8%B3%D9%82%D9%81-%D9%81%D9%84%D8%B2)/",
       "priceMarket": 47500000000,
-      "priceFactory": 21770000000,
-      "change": 700000000,
-      "changePercent": 1.5,
+      "priceFactory": 30680000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴,۷۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۱۷۷,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۰۶۸,۰۰۰,۰۰۰"
     },
     {
       "id": "پژو-207-اتوماتیک-پانوراما",
@@ -301,12 +301,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140872/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D8%B3%D9%82%D9%81-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C)/",
       "priceMarket": 49200000000,
-      "priceFactory": 22260000000,
-      "change": -400000000,
-      "changePercent": -0.81,
+      "priceFactory": 31290000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴,۹۲۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۲۲۶,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۱۲۹,۰۰۰,۰۰۰"
     },
     {
       "id": "راناپلاس",
@@ -315,12 +315,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/137641/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B1%D8%A7%D9%86%D8%A7-%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%85%D9%88%D8%AA%D9%88%D8%B1-TU5P/",
       "priceMarket": 27900000000,
-      "priceFactory": 16227000000,
-      "change": 100000000,
-      "changePercent": 0.36,
+      "priceFactory": 21450000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۷۹۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱,۶۲۲,۷۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۱۴۵,۰۰۰,۰۰۰"
     },
     {
       "id": "تارا-دستی-V1",
@@ -329,12 +329,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140943/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%D8%A7-6-%D8%B3%D8%B1%D8%B9%D8%AA%D9%87-%D8%AF%D8%B3%D8%AA%DB%8C-V1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 33900000000,
-      "priceFactory": 20637000000,
-      "change": 450000000,
-      "changePercent": 1.35,
+      "priceFactory": 29010000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۳۹۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۰۶۳,۷۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۹۰۱,۰۰۰,۰۰۰"
     },
     {
       "id": "تارا-اتوماتیک-V4",
@@ -346,9 +346,9 @@
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
-      "status": "not-selling",
+      "status": "discontinued",
       "rawPriceMarket": "۴,۵۳۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف تولید"
     },
     {
       "id": "تارا-اتوماتیک-توربو",
@@ -357,12 +357,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/143028/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%AA%D9%88%D8%B1%D8%A8%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
       "priceMarket": 48000000000,
-      "priceFactory": 27400000000,
-      "change": -1400000000,
-      "changePercent": -2.83,
+      "priceFactory": 38650000000,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲,۷۴۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۸۶۵,۰۰۰,۰۰۰"
     },
     {
       "id": "هایما-اس-5-S5-پرو",
@@ -371,12 +371,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/134549/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-S5-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D8%A7-%D8%A2%D9%BE%D8%B4%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF/",
       "priceMarket": 60000000000,
-      "priceFactory": null,
-      "change": -800000000,
-      "changePercent": -1.32,
-      "status": "discontinued",
+      "priceFactory": 40790000000,
+      "change": 0,
+      "changePercent": 0,
+      "status": "available",
       "rawPriceMarket": "۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف تولید"
+      "rawPriceFactory": "۴,۰۷۹,۰۰۰,۰۰۰"
     },
     {
       "id": "هایما-اس-7-S7-پرو",
@@ -386,8 +386,8 @@
       "url": "https://www.iranjib.ir/shownews/126838//t",
       "priceMarket": 78100000000,
       "priceFactory": null,
-      "change": 2600000000,
-      "changePercent": 3.44,
+      "change": 0,
+      "changePercent": 0,
       "status": "discontinued",
       "rawPriceMarket": "۷,۸۱۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف تولید"
@@ -399,12 +399,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140945/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%DB%8C%E2%80%8C%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 84500000000,
-      "priceFactory": null,
-      "change": -100000000,
-      "changePercent": -0.12,
-      "status": "discontinued",
+      "priceFactory": 49410000000,
+      "change": 0,
+      "changePercent": 0,
+      "status": "available",
       "rawPriceMarket": "۸,۴۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف تولید"
+      "rawPriceFactory": "۴,۹۴۱,۰۰۰,۰۰۰"
     },
     {
       "id": "هایما-7X",
@@ -413,12 +413,12 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/113674/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88:-%D9%87%D8%A7%D9%8A%D9%85%D8%A7-7X/",
       "priceMarket": 71150000000,
-      "priceFactory": null,
+      "priceFactory": 55940000000,
       "change": 0,
       "changePercent": 0,
-      "status": "discontinued",
+      "status": "available",
       "rawPriceMarket": "۷,۱۱۵,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف تولید"
+      "rawPriceFactory": "۵,۵۹۴,۰۰۰,۰۰۰"
     },
     {
       "id": "پیکاپ-فوتون-اتوماتیک",
@@ -441,12 +441,26 @@
       "group": "domestic",
       "url": "https://www.iranjib.ir/shownews/140944/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%DB%8C%E2%80%8C%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
       "priceMarket": 60500000000,
-      "priceFactory": 32000000000,
-      "change": 200000000,
-      "changePercent": 0.33,
-      "status": "available",
+      "priceFactory": null,
+      "change": 0,
+      "changePercent": 0,
+      "status": "discontinued",
       "rawPriceMarket": "۶,۰۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳,۲۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "توقف تولید"
+    },
+    {
+      "id": "سفیر-R7",
+      "name": "سفیر R7",
+      "category": "ایران خودرو",
+      "group": "domestic",
+      "url": "https://www.iranjib.ir/shownews/150648/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D9%81%DB%8C%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
+      "priceMarket": 85390000000,
+      "priceFactory": null,
+      "change": 0,
+      "changePercent": 0,
+      "status": "coming-soon",
+      "rawPriceMarket": "به زودی",
+      "rawPriceFactory": "۸,۵۳۹,۰۰۰,۰۰۰"
     },
     {
       "id": "سهند-S",
@@ -470,8 +484,8 @@
       "url": null,
       "priceMarket": 28900000000,
       "priceFactory": null,
-      "change": -100000000,
-      "changePercent": -0.34,
+      "change": 0,
+      "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۲,۸۹۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "به زودی"
@@ -484,8 +498,8 @@
       "url": "https://www.iranjib.ir/shownews/138966/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B7%D9%84%D8%B3-S-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
       "priceMarket": 21400000000,
       "priceFactory": 15440000000,
-      "change": -200000000,
-      "changePercent": -0.93,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۱۴۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۵۴۴,۰۰۰,۰۰۰"
@@ -540,8 +554,8 @@
       "url": "https://www.iranjib.ir/shownews/141011//t",
       "priceMarket": 20980000000,
       "priceFactory": 15590000000,
-      "change": -20000000,
-      "changePercent": -0.1,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۰۹۸,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۵۵۹,۰۰۰,۰۰۰"
@@ -554,8 +568,8 @@
       "url": "https://www.iranjib.ir/shownews/141012/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7-S-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
       "priceMarket": 24300000000,
       "priceFactory": 16030000000,
-      "change": -200000000,
-      "changePercent": -0.82,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۴۳۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۶۰۳,۰۰۰,۰۰۰"
@@ -582,8 +596,8 @@
       "url": null,
       "priceMarket": 20480000000,
       "priceFactory": 10450000000,
-      "change": 20000000,
-      "changePercent": 0.1,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۰۴۸,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۰۴۵,۰۰۰,۰۰۰"
@@ -596,8 +610,8 @@
       "url": null,
       "priceMarket": 20370000000,
       "priceFactory": 15270000000,
-      "change": -60000000,
-      "changePercent": -0.29,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۰۳۷,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۵۲۷,۰۰۰,۰۰۰"
@@ -610,8 +624,8 @@
       "url": null,
       "priceMarket": 20500000000,
       "priceFactory": 15370000000,
-      "change": -30000000,
-      "changePercent": -0.15,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۰۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۵۳۷,۰۰۰,۰۰۰"
@@ -652,8 +666,8 @@
       "url": "https://www.iranjib.ir/shownews/95044/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D9%88-%D8%B1%D9%81%D8%A7%D9%87%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
       "priceMarket": 32270000000,
       "priceFactory": 22650000000,
-      "change": -130000000,
-      "changePercent": -0.4,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۲۲۷,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۲۶۵,۰۰۰,۰۰۰"
@@ -666,8 +680,8 @@
       "url": null,
       "priceMarket": 35450000000,
       "priceFactory": 22890000000,
-      "change": -450000000,
-      "changePercent": -1.25,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۵۴۵,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۲۸۹,۰۰۰,۰۰۰"
@@ -680,8 +694,8 @@
       "url": "https://www.iranjib.ir/shownews/107626/saipa-shahin/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
       "priceMarket": 36900000000,
       "priceFactory": 25660000000,
-      "change": 800000000,
-      "changePercent": 2.22,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۶۹۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۵۶۶,۰۰۰,۰۰۰"
@@ -708,8 +722,8 @@
       "url": null,
       "priceMarket": 34100000000,
       "priceFactory": 14590000000,
-      "change": 200000000,
-      "changePercent": 0.59,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۴۱۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۴۵۹,۰۰۰,۰۰۰"
@@ -722,8 +736,8 @@
       "url": "https://www.iranjib.ir/shownews/136026/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%BE%D8%B1%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%86%D8%AA-151-%D8%AC%D8%AF%DB%8C%D8%AF-(%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%DB%8C%D8%A7%D9%81%D8%AA%D9%87)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
       "priceMarket": 18100000000,
       "priceFactory": 14100000000,
-      "change": -20000000,
-      "changePercent": -0.11,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱,۸۱۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۴۱۰,۰۰۰,۰۰۰"
@@ -736,8 +750,8 @@
       "url": null,
       "priceMarket": 18290000000,
       "priceFactory": 14400000000,
-      "change": -10000000,
-      "changePercent": -0.05,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱,۸۲۹,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱,۴۴۰,۰۰۰,۰۰۰"
@@ -750,8 +764,8 @@
       "url": null,
       "priceMarket": 28600000000,
       "priceFactory": 25000000000,
-      "change": -500000000,
-      "changePercent": -1.72,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲,۸۶۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۵۰۰,۰۰۰,۰۰۰"
@@ -764,8 +778,8 @@
       "url": "https://www.iranjib.ir/shownews/140959/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS55-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(441P)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
       "priceMarket": 30000000000,
       "priceFactory": 26900000000,
-      "change": -700000000,
-      "changePercent": -2.28,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۶۹۰,۰۰۰,۰۰۰"
@@ -792,8 +806,8 @@
       "url": "https://www.iranjib.ir/shownews/136938/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS35-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(421P)-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
       "priceMarket": 67500000000,
       "priceFactory": 33040000000,
-      "change": 1600000000,
-      "changePercent": 2.43,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۶,۷۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳,۳۰۴,۰۰۰,۰۰۰"
@@ -806,8 +820,8 @@
       "url": "https://www.iranjib.ir/shownews/140958/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS55-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(441P)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
       "priceMarket": 88000000000,
       "priceFactory": 37920000000,
-      "change": -500000000,
-      "changePercent": -0.56,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۸,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳,۷۹۲,۰۰۰,۰۰۰"
@@ -820,8 +834,8 @@
       "url": null,
       "priceMarket": 93000000000,
       "priceFactory": 58190000000,
-      "change": 400000000,
-      "changePercent": 0.43,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹,۳۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۵,۸۱۹,۰۰۰,۰۰۰"
@@ -834,8 +848,8 @@
       "url": "https://www.iranjib.ir/shownews/146730/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%B3%DB%8C%D8%AA%D8%B1%D9%88%D8%A6%D9%86-C3-XR-V1-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
       "priceMarket": 59500000000,
       "priceFactory": 33893000000,
-      "change": 500000000,
-      "changePercent": 0.85,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵,۹۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳,۳۸۹,۳۰۰,۰۰۰"
@@ -848,8 +862,8 @@
       "url": null,
       "priceMarket": 47600000000,
       "priceFactory": 44000000000,
-      "change": 200000000,
-      "changePercent": 0.42,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴,۷۶۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۴,۴۰۰,۰۰۰,۰۰۰"
@@ -918,8 +932,8 @@
       "url": null,
       "priceMarket": 61000000000,
       "priceFactory": null,
-      "change": 1000000000,
-      "changePercent": 1.67,
+      "change": 0,
+      "changePercent": 0,
       "status": "discontinued",
       "rawPriceMarket": "۶,۱۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف تولید"
@@ -932,8 +946,8 @@
       "url": "https://www.iranjib.ir/shownews/118877/gt/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D8%B1%DB%8C%D8%B2%D9%886-%D8%AC%DB%8C-%D8%AA%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
       "priceMarket": 78000000000,
       "priceFactory": 43200000000,
-      "change": 1000000000,
-      "changePercent": 1.3,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۴,۳۲۰,۰۰۰,۰۰۰"
@@ -946,8 +960,8 @@
       "url": null,
       "priceMarket": 109000000000,
       "priceFactory": 62540000000,
-      "change": 500000000,
-      "changePercent": 0.46,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۹۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۲۵۴,۰۰۰,۰۰۰"
@@ -960,8 +974,8 @@
       "url": "https://www.iranjib.ir/shownews/128565/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AA%DB%8C%DA%AF%D9%88-7-%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3-%D8%AF%D9%88-%D8%AF%DB%8C%D9%81%D8%B1%D8%A7%D9%86%D8%B3%DB%8C%D9%84-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
       "priceMarket": 92600000000,
       "priceFactory": 55530000000,
-      "change": 100000000,
-      "changePercent": 0.11,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹,۲۶۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۵,۵۵۳,۰۰۰,۰۰۰"
@@ -988,8 +1002,8 @@
       "url": null,
       "priceMarket": 86800000000,
       "priceFactory": 51750000000,
-      "change": 1300000000,
-      "changePercent": 1.52,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۸,۶۸۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۵,۱۷۵,۰۰۰,۰۰۰"
@@ -1002,8 +1016,8 @@
       "url": null,
       "priceMarket": 81700000000,
       "priceFactory": 72500000000,
-      "change": -1900000000,
-      "changePercent": -2.27,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۸,۱۷۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۷,۲۵۰,۰۰۰,۰۰۰"
@@ -1030,8 +1044,8 @@
       "url": "https://www.iranjib.ir/shownews/141399/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AA%DB%8C%DA%AF%D9%88-8-%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3-(F8)/",
       "priceMarket": 121500000000,
       "priceFactory": 71480000000,
-      "change": -3500000000,
-      "changePercent": -2.8,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۱۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۷,۱۴۸,۰۰۰,۰۰۰"
@@ -1058,8 +1072,8 @@
       "url": null,
       "priceMarket": 95000000000,
       "priceFactory": 62470000000,
-      "change": 1100000000,
-      "changePercent": 1.17,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۲۴۷,۰۰۰,۰۰۰"
@@ -1072,8 +1086,8 @@
       "url": "https://www.iranjib.ir/shownews/127399/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C%D9%85-TXL-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/",
       "priceMarket": 126500000000,
       "priceFactory": null,
-      "change": -1000000000,
-      "changePercent": -0.78,
+      "change": 0,
+      "changePercent": 0,
       "status": "discontinued",
       "rawPriceMarket": "۱۲,۶۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف تولید"
@@ -1086,8 +1100,8 @@
       "url": "https://www.iranjib.ir/shownews/122471/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C%D9%85-VX-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
       "priceMarket": 171200000000,
       "priceFactory": 94840000000,
-      "change": 200000000,
-      "changePercent": 0.12,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۷,۱۲۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۹,۴۸۴,۰۰۰,۰۰۰"
@@ -1156,8 +1170,8 @@
       "url": "https://www.iranjib.ir/shownews/125335/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%DB%8C-%D8%A7%D9%85-%D8%B3%DB%8C-%D8%A7%DB%8C%DA%AF%D9%84-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
       "priceMarket": 37750000000,
       "priceFactory": 24820000000,
-      "change": 50000000,
-      "changePercent": 0.13,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳,۷۷۵,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۴۸۲,۰۰۰,۰۰۰"
@@ -1170,8 +1184,8 @@
       "url": "https://www.iranjib.ir/shownews/98497/KMC/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D9%88-%D8%B1%D9%81%D8%A7%D9%87%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%DA%A9-J7-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
       "priceMarket": 78300000000,
       "priceFactory": 45720000000,
-      "change": 800000000,
-      "changePercent": 1.03,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۸۳۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۴,۵۷۲,۰۰۰,۰۰۰"
@@ -1212,8 +1226,8 @@
       "url": "https://www.iranjib.ir/shownews/118035/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%BE%DB%8C%DA%A9%D8%A7%D9%BE-KMC-T9-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
       "priceMarket": 105700000000,
       "priceFactory": 65000000000,
-      "change": 700000000,
-      "changePercent": 0.67,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۵۷۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۵۰۰,۰۰۰,۰۰۰"
@@ -1226,8 +1240,8 @@
       "url": null,
       "priceMarket": 62100000000,
       "priceFactory": 39300000000,
-      "change": -100000000,
-      "changePercent": -0.16,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۶,۲۱۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳,۹۳۰,۰۰۰,۰۰۰"
@@ -1240,8 +1254,8 @@
       "url": null,
       "priceMarket": 84900000000,
       "priceFactory": 64580000000,
-      "change": 800000000,
-      "changePercent": 0.95,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۸,۴۹۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۴۵۸,۰۰۰,۰۰۰"
@@ -1254,8 +1268,8 @@
       "url": "https://www.iranjib.ir/shownews/119676/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%81%DB%8C%D8%AF%D9%84%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B1%D8%B3%D8%AA%DB%8C%DA%98-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
       "priceMarket": 107700000000,
       "priceFactory": 75360000000,
-      "change": -800000000,
-      "changePercent": -0.74,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۷۷۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۷,۵۳۶,۰۰۰,۰۰۰"
@@ -1352,8 +1366,8 @@
       "url": null,
       "priceMarket": 140000000000,
       "priceFactory": 61730000000,
-      "change": 4000000000,
-      "changePercent": 2.94,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۴,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۱۷۳,۰۰۰,۰۰۰"
@@ -1366,8 +1380,8 @@
       "url": "https://www.iranjib.ir/shownews/140338/%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%A2%DB%8C%D8%AF/",
       "priceMarket": 53600000000,
       "priceFactory": 33750000000,
-      "change": 400000000,
-      "changePercent": 0.75,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵,۳۶۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳,۳۷۵,۰۰۰,۰۰۰"
@@ -1380,8 +1394,8 @@
       "url": "https://www.iranjib.ir/shownews/143791/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D9%88%D8%A7%D9%84-H9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%B1%D8%B6%D9%87-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/",
       "priceMarket": 168000000000,
       "priceFactory": 140520000000,
-      "change": -1000000000,
-      "changePercent": -0.59,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۴,۰۵۲,۰۰۰,۰۰۰"
@@ -1394,8 +1408,8 @@
       "url": null,
       "priceMarket": 52800000000,
       "priceFactory": null,
-      "change": 100000000,
-      "changePercent": 0.19,
+      "change": 0,
+      "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۵,۲۸۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف فروش"
@@ -1436,8 +1450,8 @@
       "url": null,
       "priceMarket": 54800000000,
       "priceFactory": null,
-      "change": -1200000000,
-      "changePercent": -2.14,
+      "change": 0,
+      "changePercent": 0,
       "status": "discontinued",
       "rawPriceMarket": "۵,۴۸۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف تولید"
@@ -1478,8 +1492,8 @@
       "url": null,
       "priceMarket": 64000000000,
       "priceFactory": 46280000000,
-      "change": 500000000,
-      "changePercent": 0.79,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۶,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۴,۶۲۸,۰۰۰,۰۰۰"
@@ -1492,8 +1506,8 @@
       "url": null,
       "priceMarket": 85100000000,
       "priceFactory": null,
-      "change": -400000000,
-      "changePercent": -0.47,
+      "change": 0,
+      "changePercent": 0,
       "status": "discontinued",
       "rawPriceMarket": "۸,۵۱۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف تولید"
@@ -1520,8 +1534,8 @@
       "url": null,
       "priceMarket": 92300000000,
       "priceFactory": null,
-      "change": 1500000000,
-      "changePercent": 1.65,
+      "change": 0,
+      "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۹,۲۳۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف فروش"
@@ -1758,8 +1772,8 @@
       "url": null,
       "priceMarket": 180000000000,
       "priceFactory": null,
-      "change": 7000000000,
-      "changePercent": 4.05,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -1772,8 +1786,8 @@
       "url": null,
       "priceMarket": 244000000000,
       "priceFactory": null,
-      "change": 9000000000,
-      "changePercent": 3.83,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۴,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "----"
@@ -1856,8 +1870,8 @@
       "url": null,
       "priceMarket": 101800000000,
       "priceFactory": 105150000000,
-      "change": -1700000000,
-      "changePercent": -1.64,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۱۸۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۰,۵۱۵,۰۰۰,۰۰۰"
@@ -1926,8 +1940,8 @@
       "url": null,
       "priceMarket": 532000000000,
       "priceFactory": 277000000000,
-      "change": -9000000000,
-      "changePercent": -1.66,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵۳,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲۷,۷۰۰,۰۰۰,۰۰۰"
@@ -1940,8 +1954,8 @@
       "url": null,
       "priceMarket": 560000000000,
       "priceFactory": 292000000000,
-      "change": -7000000000,
-      "changePercent": -1.23,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵۶,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲۹,۲۰۰,۰۰۰,۰۰۰"
@@ -1954,8 +1968,8 @@
       "url": null,
       "priceMarket": 646000000000,
       "priceFactory": 370000000000,
-      "change": 6000000000,
-      "changePercent": 0.94,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۶۴,۶۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳۷,۰۰۰,۰۰۰,۰۰۰"
@@ -1968,8 +1982,8 @@
       "url": null,
       "priceMarket": 790000000000,
       "priceFactory": 570000000000,
-      "change": 9000000000,
-      "changePercent": 1.15,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷۹,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۵۷,۰۰۰,۰۰۰,۰۰۰"
@@ -1982,8 +1996,8 @@
       "url": null,
       "priceMarket": 529000000000,
       "priceFactory": 270000000000,
-      "change": 9000000000,
-      "changePercent": 1.73,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵۲,۹۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲۷,۰۰۰,۰۰۰,۰۰۰"
@@ -2108,8 +2122,8 @@
       "url": null,
       "priceMarket": 193500000000,
       "priceFactory": 125000000000,
-      "change": -1000000000,
-      "changePercent": -0.51,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۹,۳۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۲,۵۰۰,۰۰۰,۰۰۰"
@@ -2122,8 +2136,8 @@
       "url": null,
       "priceMarket": 202000000000,
       "priceFactory": null,
-      "change": -5000000000,
-      "changePercent": -2.42,
+      "change": 0,
+      "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۲۰,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف فروش"
@@ -2136,8 +2150,8 @@
       "url": null,
       "priceMarket": 263000000000,
       "priceFactory": null,
-      "change": 8000000000,
-      "changePercent": 3.14,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۶,۳۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -2178,8 +2192,8 @@
       "url": null,
       "priceMarket": 248000000000,
       "priceFactory": null,
-      "change": 4000000000,
-      "changePercent": 1.64,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۴,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "----"
@@ -2276,8 +2290,8 @@
       "url": null,
       "priceMarket": 297000000000,
       "priceFactory": null,
-      "change": 7000000000,
-      "changePercent": 2.41,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۹,۷۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "----"
@@ -2290,8 +2304,8 @@
       "url": null,
       "priceMarket": 312000000000,
       "priceFactory": null,
-      "change": 9000000000,
-      "changePercent": 2.97,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳۱,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -2332,8 +2346,8 @@
       "url": null,
       "priceMarket": 145000000000,
       "priceFactory": null,
-      "change": -7000000000,
-      "changePercent": -4.61,
+      "change": 0,
+      "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۱۴,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "به زودی"
@@ -2346,8 +2360,8 @@
       "url": null,
       "priceMarket": 152000000000,
       "priceFactory": null,
-      "change": -8000000000,
-      "changePercent": -5,
+      "change": 0,
+      "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "به زودی"
@@ -2430,8 +2444,8 @@
       "url": null,
       "priceMarket": 114000000000,
       "priceFactory": 135000000000,
-      "change": 4000000000,
-      "changePercent": 3.64,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۱,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۳,۵۰۰,۰۰۰,۰۰۰"
@@ -2486,8 +2500,8 @@
       "url": null,
       "priceMarket": 152000000000,
       "priceFactory": 113550000000,
-      "change": -9000000000,
-      "changePercent": -5.59,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۱,۳۵۵,۰۰۰,۰۰۰"
@@ -2500,8 +2514,8 @@
       "url": null,
       "priceMarket": 156000000000,
       "priceFactory": null,
-      "change": -9000000000,
-      "changePercent": -5.45,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۶۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -2570,8 +2584,8 @@
       "url": null,
       "priceMarket": 138000000000,
       "priceFactory": 29958000000,
-      "change": 9000000000,
-      "changePercent": 6.98,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۲,۹۹۵,۸۰۰,۰۰۰"
@@ -2892,8 +2906,8 @@
       "url": null,
       "priceMarket": 129000000000,
       "priceFactory": 101000000000,
-      "change": -1000000000,
-      "changePercent": -0.77,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۹۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۰,۱۰۰,۰۰۰,۰۰۰"
@@ -2948,8 +2962,8 @@
       "url": null,
       "priceMarket": 184000000000,
       "priceFactory": 148000000000,
-      "change": 2000000000,
-      "changePercent": 1.1,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۴,۸۰۰,۰۰۰,۰۰۰"
@@ -3032,8 +3046,8 @@
       "url": null,
       "priceMarket": 134100000000,
       "priceFactory": 66800000000,
-      "change": -900000000,
-      "changePercent": -0.67,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۴۱۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۶۸۰,۰۰۰,۰۰۰"
@@ -3060,8 +3074,8 @@
       "url": null,
       "priceMarket": 714000000000,
       "priceFactory": 420000000000,
-      "change": 9000000000,
-      "changePercent": 1.28,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷۱,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۴۲,۰۰۰,۰۰۰,۰۰۰"
@@ -3074,8 +3088,8 @@
       "url": null,
       "priceMarket": 959000000000,
       "priceFactory": null,
-      "change": 9000000000,
-      "changePercent": 0.95,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹۵,۹۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "----"
@@ -3158,8 +3172,8 @@
       "url": null,
       "priceMarket": 245000000000,
       "priceFactory": null,
-      "change": 5000000000,
-      "changePercent": 2.08,
+      "change": 0,
+      "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف فروش"
@@ -3354,8 +3368,8 @@
       "url": null,
       "priceMarket": 164000000000,
       "priceFactory": 126800000000,
-      "change": 4000000000,
-      "changePercent": 2.5,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۲,۶۸۰,۰۰۰,۰۰۰"
@@ -3466,8 +3480,8 @@
       "url": null,
       "priceMarket": 92000000000,
       "priceFactory": null,
-      "change": 5500000000,
-      "changePercent": 6.36,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -3480,8 +3494,8 @@
       "url": null,
       "priceMarket": 78000000000,
       "priceFactory": null,
-      "change": 2000000000,
-      "changePercent": 2.63,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -3522,8 +3536,8 @@
       "url": null,
       "priceMarket": 188000000000,
       "priceFactory": null,
-      "change": 4000000000,
-      "changePercent": 2.17,
+      "change": 0,
+      "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۸۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
@@ -3566,12 +3580,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140865/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%88%D8%A7%D9%86%D8%AA-%D8%A2%D8%B1%DB%8C%D8%B3%D8%A7%D9%86-2-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 22830000000,
-        "priceFactory": 20264000000,
-        "change": 30000000,
-        "changePercent": 0.13,
+        "priceFactory": 21810000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۲۸۳,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۲۶,۴۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۱۸۱,۰۰۰,۰۰۰"
       },
       {
         "id": "وانت-آریسان-مانیتور",
@@ -3580,12 +3594,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 23350000000,
-        "priceFactory": 20500000000,
-        "change": -50000000,
-        "changePercent": -0.21,
+        "priceFactory": 22110000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۳۳۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۵۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۲۱۱,۰۰۰,۰۰۰"
       },
       {
         "id": "سورن-TU5P",
@@ -3594,12 +3608,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/143500/%D8%B3%D9%85%D9%86%D8%AF-%D8%B3%D9%88%D8%B1%D9%86-%D8%A8%D8%A7-%D9%85%D9%88%D8%AA%D9%88%D8%B1-TU5P-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%A2%DB%8C%D8%AF-+-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA/",
         "priceMarket": 34550000000,
-        "priceFactory": 19313700000,
-        "change": 50000000,
-        "changePercent": 0.14,
+        "priceFactory": 23810000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۴۵۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۳۱,۳۷۰,۰۰۰"
+        "rawPriceFactory": "۲,۳۸۱,۰۰۰,۰۰۰"
       },
       {
         "id": "سورن-XU7P-رینگ-فولادی",
@@ -3608,12 +3622,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140866/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-XU7P-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 27800000000,
-        "priceFactory": 17250000000,
-        "change": 430000000,
-        "changePercent": 1.57,
-        "status": "available",
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "coming-soon",
         "rawPriceMarket": "۲,۷۸۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۷۲۵,۰۰۰,۰۰۰"
+        "rawPriceFactory": "به زودی"
       },
       {
         "id": "سورن-XU7P",
@@ -3623,8 +3637,8 @@
         "url": null,
         "priceMarket": 28400000000,
         "priceFactory": null,
-        "change": 400000000,
-        "changePercent": 1.43,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۲,۸۴۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -3636,12 +3650,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140867/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 36000000000,
-        "priceFactory": 19241000000,
-        "change": 300000000,
-        "changePercent": 0.84,
+        "priceFactory": 24580000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۶۰۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۲۴,۱۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۴۵۸,۰۰۰,۰۰۰"
       },
       {
         "id": "سورن-پلاس-دوگانه-سوز-کپسول-بزرگ",
@@ -3651,8 +3665,8 @@
         "url": "https://www.iranjib.ir/shownews/140867/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 37500000000,
         "priceFactory": null,
-        "change": 400000000,
-        "changePercent": 1.08,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۳,۷۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -3664,12 +3678,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 35800000000,
-        "priceFactory": 20826000000,
-        "change": 200000000,
-        "changePercent": 0.56,
+        "priceFactory": 29440000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۵۸۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۸۲,۶۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۹۴۴,۰۰۰,۰۰۰"
       },
       {
         "id": "دنا-پلاس-MT6",
@@ -3678,12 +3692,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 36580000000,
-        "priceFactory": 21727000000,
-        "change": 330000000,
-        "changePercent": 0.91,
+        "priceFactory": 30150000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۶۵۸,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۱۷۲,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۰۱۵,۰۰۰,۰۰۰"
       },
       {
         "id": "دنا-پلاس-اتوماتیک",
@@ -3692,12 +3706,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140864/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A2%D9%BE%D8%B4%D9%86%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 48050000000,
-        "priceFactory": 26110000000,
-        "change": 50000000,
-        "changePercent": 0.1,
+        "priceFactory": 36760000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۸۰۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۶۱۱,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۶۷۶,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-موتور-TU3",
@@ -3706,12 +3720,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140868/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU3-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 28800000000,
-        "priceFactory": 17400000000,
+        "priceFactory": null,
         "change": 0,
         "changePercent": 0,
-        "status": "available",
+        "status": "discontinued",
         "rawPriceMarket": "۲,۸۸۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۷۴۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "توقف تولید"
       },
       {
         "id": "پژو-207-دنده-ای-هیدرولیک",
@@ -3720,12 +3734,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140869/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9)/",
         "priceMarket": 32110000000,
-        "priceFactory": 17920000000,
-        "change": 510000000,
-        "changePercent": 1.61,
-        "status": "available",
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "discontinued",
         "rawPriceMarket": "۳,۲۱۱,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۷۹۲,۰۰۰,۰۰۰"
+        "rawPriceFactory": "توقف تولید"
       },
       {
         "id": "پژو-207-دنده-ای-برقی",
@@ -3734,12 +3748,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 34130000000,
-        "priceFactory": 18477000000,
-        "change": -170000000,
-        "changePercent": -0.5,
+        "priceFactory": 25710000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۴۱۳,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۸۴۷,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۵۷۱,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-دنده-ای-پانوراما-رینگ-فولادی",
@@ -3748,12 +3762,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140870/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%BE%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7)/",
         "priceMarket": 37200000000,
-        "priceFactory": 19210000000,
+        "priceFactory": 26690000000,
         "change": 0,
         "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۷۲۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۲۱,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۶۶۹,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-دنده-ای-پانوراما",
@@ -3762,12 +3776,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140870/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%BE%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7)/",
         "priceMarket": 38200000000,
-        "priceFactory": 19670000000,
-        "change": 300000000,
-        "changePercent": 0.79,
+        "priceFactory": 27030000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۸۲۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۶۷,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۷۰۳,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-اتوماتیک",
@@ -3776,12 +3790,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140871/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D8%B3%D9%82%D9%81-%D9%81%D9%84%D8%B2)/",
         "priceMarket": 47500000000,
-        "priceFactory": 21770000000,
-        "change": 700000000,
-        "changePercent": 1.5,
+        "priceFactory": 30680000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۷۵۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۱۷۷,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۰۶۸,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-اتوماتیک-پانوراما",
@@ -3790,12 +3804,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140872/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D8%B3%D9%82%D9%81-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C)/",
         "priceMarket": 49200000000,
-        "priceFactory": 22260000000,
-        "change": -400000000,
-        "changePercent": -0.81,
+        "priceFactory": 31290000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۹۲۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۲۲۶,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۱۲۹,۰۰۰,۰۰۰"
       },
       {
         "id": "راناپلاس",
@@ -3804,12 +3818,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/137641/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B1%D8%A7%D9%86%D8%A7-%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%85%D9%88%D8%AA%D9%88%D8%B1-TU5P/",
         "priceMarket": 27900000000,
-        "priceFactory": 16227000000,
-        "change": 100000000,
-        "changePercent": 0.36,
+        "priceFactory": 21450000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۷۹۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۶۲۲,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۱۴۵,۰۰۰,۰۰۰"
       },
       {
         "id": "تارا-دستی-V1",
@@ -3818,12 +3832,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140943/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%D8%A7-6-%D8%B3%D8%B1%D8%B9%D8%AA%D9%87-%D8%AF%D8%B3%D8%AA%DB%8C-V1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 33900000000,
-        "priceFactory": 20637000000,
-        "change": 450000000,
-        "changePercent": 1.35,
+        "priceFactory": 29010000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۳۹۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۶۳,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۹۰۱,۰۰۰,۰۰۰"
       },
       {
         "id": "تارا-اتوماتیک-V4",
@@ -3835,9 +3849,9 @@
         "priceFactory": null,
         "change": 0,
         "changePercent": 0,
-        "status": "not-selling",
+        "status": "discontinued",
         "rawPriceMarket": "۴,۵۳۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف فروش"
+        "rawPriceFactory": "توقف تولید"
       },
       {
         "id": "تارا-اتوماتیک-توربو",
@@ -3846,12 +3860,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/143028/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%AA%D9%88%D8%B1%D8%A8%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
         "priceMarket": 48000000000,
-        "priceFactory": 27400000000,
-        "change": -1400000000,
-        "changePercent": -2.83,
+        "priceFactory": 38650000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۸۰۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۷۴۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۸۶۵,۰۰۰,۰۰۰"
       },
       {
         "id": "هایما-اس-5-S5-پرو",
@@ -3860,12 +3874,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/134549/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-S5-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D8%A7-%D8%A2%D9%BE%D8%B4%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF/",
         "priceMarket": 60000000000,
-        "priceFactory": null,
-        "change": -800000000,
-        "changePercent": -1.32,
-        "status": "discontinued",
+        "priceFactory": 40790000000,
+        "change": 0,
+        "changePercent": 0,
+        "status": "available",
         "rawPriceMarket": "۶,۰۰۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف تولید"
+        "rawPriceFactory": "۴,۰۷۹,۰۰۰,۰۰۰"
       },
       {
         "id": "هایما-اس-7-S7-پرو",
@@ -3875,8 +3889,8 @@
         "url": "https://www.iranjib.ir/shownews/126838//t",
         "priceMarket": 78100000000,
         "priceFactory": null,
-        "change": 2600000000,
-        "changePercent": 3.44,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۷,۸۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -3888,12 +3902,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140945/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%DB%8C%E2%80%8C%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 84500000000,
-        "priceFactory": null,
-        "change": -100000000,
-        "changePercent": -0.12,
-        "status": "discontinued",
+        "priceFactory": 49410000000,
+        "change": 0,
+        "changePercent": 0,
+        "status": "available",
         "rawPriceMarket": "۸,۴۵۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف تولید"
+        "rawPriceFactory": "۴,۹۴۱,۰۰۰,۰۰۰"
       },
       {
         "id": "هایما-7X",
@@ -3902,12 +3916,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/113674/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88:-%D9%87%D8%A7%D9%8A%D9%85%D8%A7-7X/",
         "priceMarket": 71150000000,
-        "priceFactory": null,
+        "priceFactory": 55940000000,
         "change": 0,
         "changePercent": 0,
-        "status": "discontinued",
+        "status": "available",
         "rawPriceMarket": "۷,۱۱۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف تولید"
+        "rawPriceFactory": "۵,۵۹۴,۰۰۰,۰۰۰"
       },
       {
         "id": "پیکاپ-فوتون-اتوماتیک",
@@ -3930,12 +3944,26 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140944/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%DB%8C%E2%80%8C%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 60500000000,
-        "priceFactory": 32000000000,
-        "change": 200000000,
-        "changePercent": 0.33,
-        "status": "available",
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "discontinued",
         "rawPriceMarket": "۶,۰۵۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۳,۲۰۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "توقف تولید"
+      },
+      {
+        "id": "سفیر-R7",
+        "name": "سفیر R7",
+        "category": "ایران خودرو",
+        "group": "domestic",
+        "url": "https://www.iranjib.ir/shownews/150648/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D9%81%DB%8C%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
+        "priceMarket": 85390000000,
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "coming-soon",
+        "rawPriceMarket": "به زودی",
+        "rawPriceFactory": "۸,۵۳۹,۰۰۰,۰۰۰"
       }
     ],
     "سایپا": [
@@ -3961,8 +3989,8 @@
         "url": null,
         "priceMarket": 28900000000,
         "priceFactory": null,
-        "change": -100000000,
-        "changePercent": -0.34,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۲,۸۹۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -3975,8 +4003,8 @@
         "url": "https://www.iranjib.ir/shownews/138966/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B7%D9%84%D8%B3-S-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
         "priceMarket": 21400000000,
         "priceFactory": 15440000000,
-        "change": -200000000,
-        "changePercent": -0.93,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۱۴۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۴۴,۰۰۰,۰۰۰"
@@ -4031,8 +4059,8 @@
         "url": "https://www.iranjib.ir/shownews/141011//t",
         "priceMarket": 20980000000,
         "priceFactory": 15590000000,
-        "change": -20000000,
-        "changePercent": -0.1,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۹۸,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۵۹,۰۰۰,۰۰۰"
@@ -4045,8 +4073,8 @@
         "url": "https://www.iranjib.ir/shownews/141012/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7-S-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 24300000000,
         "priceFactory": 16030000000,
-        "change": -200000000,
-        "changePercent": -0.82,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۴۳۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۶۰۳,۰۰۰,۰۰۰"
@@ -4073,8 +4101,8 @@
         "url": null,
         "priceMarket": 20480000000,
         "priceFactory": 10450000000,
-        "change": 20000000,
-        "changePercent": 0.1,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۴۸,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۰۴۵,۰۰۰,۰۰۰"
@@ -4087,8 +4115,8 @@
         "url": null,
         "priceMarket": 20370000000,
         "priceFactory": 15270000000,
-        "change": -60000000,
-        "changePercent": -0.29,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۳۷,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۲۷,۰۰۰,۰۰۰"
@@ -4101,8 +4129,8 @@
         "url": null,
         "priceMarket": 20500000000,
         "priceFactory": 15370000000,
-        "change": -30000000,
-        "changePercent": -0.15,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۳۷,۰۰۰,۰۰۰"
@@ -4143,8 +4171,8 @@
         "url": "https://www.iranjib.ir/shownews/95044/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D9%88-%D8%B1%D9%81%D8%A7%D9%87%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 32270000000,
         "priceFactory": 22650000000,
-        "change": -130000000,
-        "changePercent": -0.4,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۲۲۷,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۲۶۵,۰۰۰,۰۰۰"
@@ -4157,8 +4185,8 @@
         "url": null,
         "priceMarket": 35450000000,
         "priceFactory": 22890000000,
-        "change": -450000000,
-        "changePercent": -1.25,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۵۴۵,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۲۸۹,۰۰۰,۰۰۰"
@@ -4171,8 +4199,8 @@
         "url": "https://www.iranjib.ir/shownews/107626/saipa-shahin/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 36900000000,
         "priceFactory": 25660000000,
-        "change": 800000000,
-        "changePercent": 2.22,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۶۹۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۵۶۶,۰۰۰,۰۰۰"
@@ -4199,8 +4227,8 @@
         "url": null,
         "priceMarket": 34100000000,
         "priceFactory": 14590000000,
-        "change": 200000000,
-        "changePercent": 0.59,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۴۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۴۵۹,۰۰۰,۰۰۰"
@@ -4213,8 +4241,8 @@
         "url": "https://www.iranjib.ir/shownews/136026/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%BE%D8%B1%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%86%D8%AA-151-%D8%AC%D8%AF%DB%8C%D8%AF-(%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%DB%8C%D8%A7%D9%81%D8%AA%D9%87)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 18100000000,
         "priceFactory": 14100000000,
-        "change": -20000000,
-        "changePercent": -0.11,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱,۸۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۴۱۰,۰۰۰,۰۰۰"
@@ -4227,8 +4255,8 @@
         "url": null,
         "priceMarket": 18290000000,
         "priceFactory": 14400000000,
-        "change": -10000000,
-        "changePercent": -0.05,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱,۸۲۹,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۴۴۰,۰۰۰,۰۰۰"
@@ -4241,8 +4269,8 @@
         "url": null,
         "priceMarket": 28600000000,
         "priceFactory": 25000000000,
-        "change": -500000000,
-        "changePercent": -1.72,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۸۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۵۰۰,۰۰۰,۰۰۰"
@@ -4255,8 +4283,8 @@
         "url": "https://www.iranjib.ir/shownews/140959/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS55-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(441P)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 30000000000,
         "priceFactory": 26900000000,
-        "change": -700000000,
-        "changePercent": -2.28,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۶۹۰,۰۰۰,۰۰۰"
@@ -4283,8 +4311,8 @@
         "url": "https://www.iranjib.ir/shownews/136938/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS35-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(421P)-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 67500000000,
         "priceFactory": 33040000000,
-        "change": 1600000000,
-        "changePercent": 2.43,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶,۷۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۳۰۴,۰۰۰,۰۰۰"
@@ -4297,8 +4325,8 @@
         "url": "https://www.iranjib.ir/shownews/140958/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS55-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(441P)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 88000000000,
         "priceFactory": 37920000000,
-        "change": -500000000,
-        "changePercent": -0.56,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۷۹۲,۰۰۰,۰۰۰"
@@ -4311,8 +4339,8 @@
         "url": null,
         "priceMarket": 93000000000,
         "priceFactory": 58190000000,
-        "change": 400000000,
-        "changePercent": 0.43,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۳۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵,۸۱۹,۰۰۰,۰۰۰"
@@ -4325,8 +4353,8 @@
         "url": "https://www.iranjib.ir/shownews/146730/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%B3%DB%8C%D8%AA%D8%B1%D9%88%D8%A6%D9%86-C3-XR-V1-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 59500000000,
         "priceFactory": 33893000000,
-        "change": 500000000,
-        "changePercent": 0.85,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵,۹۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۳۸۹,۳۰۰,۰۰۰"
@@ -4341,8 +4369,8 @@
         "url": null,
         "priceMarket": 47600000000,
         "priceFactory": 44000000000,
-        "change": 200000000,
-        "changePercent": 0.42,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۷۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۴۰۰,۰۰۰,۰۰۰"
@@ -4411,8 +4439,8 @@
         "url": null,
         "priceMarket": 61000000000,
         "priceFactory": null,
-        "change": 1000000000,
-        "changePercent": 1.67,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۶,۱۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -4425,8 +4453,8 @@
         "url": "https://www.iranjib.ir/shownews/118877/gt/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D8%B1%DB%8C%D8%B2%D9%886-%D8%AC%DB%8C-%D8%AA%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 78000000000,
         "priceFactory": 43200000000,
-        "change": 1000000000,
-        "changePercent": 1.3,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۳۲۰,۰۰۰,۰۰۰"
@@ -4439,8 +4467,8 @@
         "url": null,
         "priceMarket": 109000000000,
         "priceFactory": 62540000000,
-        "change": 500000000,
-        "changePercent": 0.46,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۲۵۴,۰۰۰,۰۰۰"
@@ -4453,8 +4481,8 @@
         "url": "https://www.iranjib.ir/shownews/128565/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AA%DB%8C%DA%AF%D9%88-7-%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3-%D8%AF%D9%88-%D8%AF%DB%8C%D9%81%D8%B1%D8%A7%D9%86%D8%B3%DB%8C%D9%84-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 92600000000,
         "priceFactory": 55530000000,
-        "change": 100000000,
-        "changePercent": 0.11,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۲۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵,۵۵۳,۰۰۰,۰۰۰"
@@ -4481,8 +4509,8 @@
         "url": null,
         "priceMarket": 86800000000,
         "priceFactory": 51750000000,
-        "change": 1300000000,
-        "changePercent": 1.52,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۶۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵,۱۷۵,۰۰۰,۰۰۰"
@@ -4495,8 +4523,8 @@
         "url": null,
         "priceMarket": 81700000000,
         "priceFactory": 72500000000,
-        "change": -1900000000,
-        "changePercent": -2.27,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۱۷۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۷,۲۵۰,۰۰۰,۰۰۰"
@@ -4523,8 +4551,8 @@
         "url": "https://www.iranjib.ir/shownews/141399/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AA%DB%8C%DA%AF%D9%88-8-%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3-(F8)/",
         "priceMarket": 121500000000,
         "priceFactory": 71480000000,
-        "change": -3500000000,
-        "changePercent": -2.8,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۲,۱۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۷,۱۴۸,۰۰۰,۰۰۰"
@@ -4551,8 +4579,8 @@
         "url": null,
         "priceMarket": 95000000000,
         "priceFactory": 62470000000,
-        "change": 1100000000,
-        "changePercent": 1.17,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۵۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۲۴۷,۰۰۰,۰۰۰"
@@ -4565,8 +4593,8 @@
         "url": "https://www.iranjib.ir/shownews/127399/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C%D9%85-TXL-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/",
         "priceMarket": 126500000000,
         "priceFactory": null,
-        "change": -1000000000,
-        "changePercent": -0.78,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۱۲,۶۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -4579,8 +4607,8 @@
         "url": "https://www.iranjib.ir/shownews/122471/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C%D9%85-VX-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 171200000000,
         "priceFactory": 94840000000,
-        "change": 200000000,
-        "changePercent": 0.12,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۷,۱۲۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۹,۴۸۴,۰۰۰,۰۰۰"
@@ -4651,8 +4679,8 @@
         "url": "https://www.iranjib.ir/shownews/125335/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%DB%8C-%D8%A7%D9%85-%D8%B3%DB%8C-%D8%A7%DB%8C%DA%AF%D9%84-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
         "priceMarket": 37750000000,
         "priceFactory": 24820000000,
-        "change": 50000000,
-        "changePercent": 0.13,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۷۷۵,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۴۸۲,۰۰۰,۰۰۰"
@@ -4665,8 +4693,8 @@
         "url": "https://www.iranjib.ir/shownews/98497/KMC/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D9%88-%D8%B1%D9%81%D8%A7%D9%87%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%DA%A9-J7-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
         "priceMarket": 78300000000,
         "priceFactory": 45720000000,
-        "change": 800000000,
-        "changePercent": 1.03,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷,۸۳۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۵۷۲,۰۰۰,۰۰۰"
@@ -4707,8 +4735,8 @@
         "url": "https://www.iranjib.ir/shownews/118035/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%BE%DB%8C%DA%A9%D8%A7%D9%BE-KMC-T9-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
         "priceMarket": 105700000000,
         "priceFactory": 65000000000,
-        "change": 700000000,
-        "changePercent": 0.67,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۵۷۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۵۰۰,۰۰۰,۰۰۰"
@@ -4723,8 +4751,8 @@
         "url": null,
         "priceMarket": 62100000000,
         "priceFactory": 39300000000,
-        "change": -100000000,
-        "changePercent": -0.16,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶,۲۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۹۳۰,۰۰۰,۰۰۰"
@@ -4737,8 +4765,8 @@
         "url": null,
         "priceMarket": 84900000000,
         "priceFactory": 64580000000,
-        "change": 800000000,
-        "changePercent": 0.95,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۴۹۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۴۵۸,۰۰۰,۰۰۰"
@@ -4751,8 +4779,8 @@
         "url": "https://www.iranjib.ir/shownews/119676/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%81%DB%8C%D8%AF%D9%84%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B1%D8%B3%D8%AA%DB%8C%DA%98-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
         "priceMarket": 107700000000,
         "priceFactory": 75360000000,
-        "change": -800000000,
-        "changePercent": -0.74,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۷۷۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۷,۵۳۶,۰۰۰,۰۰۰"
@@ -4849,8 +4877,8 @@
         "url": null,
         "priceMarket": 140000000000,
         "priceFactory": 61730000000,
-        "change": 4000000000,
-        "changePercent": 2.94,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۴,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۱۷۳,۰۰۰,۰۰۰"
@@ -4863,8 +4891,8 @@
         "url": "https://www.iranjib.ir/shownews/140338/%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%A2%DB%8C%D8%AF/",
         "priceMarket": 53600000000,
         "priceFactory": 33750000000,
-        "change": 400000000,
-        "changePercent": 0.75,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵,۳۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۳۷۵,۰۰۰,۰۰۰"
@@ -4877,8 +4905,8 @@
         "url": "https://www.iranjib.ir/shownews/143791/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D9%88%D8%A7%D9%84-H9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%B1%D8%B6%D9%87-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/",
         "priceMarket": 168000000000,
         "priceFactory": 140520000000,
-        "change": -1000000000,
-        "changePercent": -0.59,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۶,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۴,۰۵۲,۰۰۰,۰۰۰"
@@ -4893,8 +4921,8 @@
         "url": null,
         "priceMarket": 52800000000,
         "priceFactory": null,
-        "change": 100000000,
-        "changePercent": 0.19,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۵,۲۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -4935,8 +4963,8 @@
         "url": null,
         "priceMarket": 54800000000,
         "priceFactory": null,
-        "change": -1200000000,
-        "changePercent": -2.14,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۵,۴۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -4977,8 +5005,8 @@
         "url": null,
         "priceMarket": 64000000000,
         "priceFactory": 46280000000,
-        "change": 500000000,
-        "changePercent": 0.79,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۶۲۸,۰۰۰,۰۰۰"
@@ -4991,8 +5019,8 @@
         "url": null,
         "priceMarket": 85100000000,
         "priceFactory": null,
-        "change": -400000000,
-        "changePercent": -0.47,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۸,۵۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -5019,8 +5047,8 @@
         "url": null,
         "priceMarket": 92300000000,
         "priceFactory": null,
-        "change": 1500000000,
-        "changePercent": 1.65,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۹,۲۳۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -5263,8 +5291,8 @@
         "url": null,
         "priceMarket": 180000000000,
         "priceFactory": null,
-        "change": 7000000000,
-        "changePercent": 4.05,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۸,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -5277,8 +5305,8 @@
         "url": null,
         "priceMarket": 244000000000,
         "priceFactory": null,
-        "change": 9000000000,
-        "changePercent": 3.83,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۴,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -5363,8 +5391,8 @@
         "url": null,
         "priceMarket": 101800000000,
         "priceFactory": 105150000000,
-        "change": -1700000000,
-        "changePercent": -1.64,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۱۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۰,۵۱۵,۰۰۰,۰۰۰"
@@ -5437,8 +5465,8 @@
         "url": null,
         "priceMarket": 532000000000,
         "priceFactory": 277000000000,
-        "change": -9000000000,
-        "changePercent": -1.66,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵۳,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲۷,۷۰۰,۰۰۰,۰۰۰"
@@ -5451,8 +5479,8 @@
         "url": null,
         "priceMarket": 560000000000,
         "priceFactory": 292000000000,
-        "change": -7000000000,
-        "changePercent": -1.23,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵۶,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲۹,۲۰۰,۰۰۰,۰۰۰"
@@ -5465,8 +5493,8 @@
         "url": null,
         "priceMarket": 646000000000,
         "priceFactory": 370000000000,
-        "change": 6000000000,
-        "changePercent": 0.94,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶۴,۶۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳۷,۰۰۰,۰۰۰,۰۰۰"
@@ -5479,8 +5507,8 @@
         "url": null,
         "priceMarket": 790000000000,
         "priceFactory": 570000000000,
-        "change": 9000000000,
-        "changePercent": 1.15,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷۹,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵۷,۰۰۰,۰۰۰,۰۰۰"
@@ -5493,8 +5521,8 @@
         "url": null,
         "priceMarket": 529000000000,
         "priceFactory": 270000000000,
-        "change": 9000000000,
-        "changePercent": 1.73,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵۲,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲۷,۰۰۰,۰۰۰,۰۰۰"
@@ -5619,8 +5647,8 @@
         "url": null,
         "priceMarket": 193500000000,
         "priceFactory": 125000000000,
-        "change": -1000000000,
-        "changePercent": -0.51,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۹,۳۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۲,۵۰۰,۰۰۰,۰۰۰"
@@ -5633,8 +5661,8 @@
         "url": null,
         "priceMarket": 202000000000,
         "priceFactory": null,
-        "change": -5000000000,
-        "changePercent": -2.42,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۲۰,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -5647,8 +5675,8 @@
         "url": null,
         "priceMarket": 263000000000,
         "priceFactory": null,
-        "change": 8000000000,
-        "changePercent": 3.14,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۶,۳۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -5689,8 +5717,8 @@
         "url": null,
         "priceMarket": 248000000000,
         "priceFactory": null,
-        "change": 4000000000,
-        "changePercent": 1.64,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۴,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -5787,8 +5815,8 @@
         "url": null,
         "priceMarket": 297000000000,
         "priceFactory": null,
-        "change": 7000000000,
-        "changePercent": 2.41,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۹,۷۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -5801,8 +5829,8 @@
         "url": null,
         "priceMarket": 312000000000,
         "priceFactory": null,
-        "change": 9000000000,
-        "changePercent": 2.97,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳۱,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -5845,8 +5873,8 @@
         "url": null,
         "priceMarket": 145000000000,
         "priceFactory": null,
-        "change": -7000000000,
-        "changePercent": -4.61,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۱۴,۵۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -5859,8 +5887,8 @@
         "url": null,
         "priceMarket": 152000000000,
         "priceFactory": null,
-        "change": -8000000000,
-        "changePercent": -5,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -5943,8 +5971,8 @@
         "url": null,
         "priceMarket": 114000000000,
         "priceFactory": 135000000000,
-        "change": 4000000000,
-        "changePercent": 3.64,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۱,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۳,۵۰۰,۰۰۰,۰۰۰"
@@ -6001,8 +6029,8 @@
         "url": null,
         "priceMarket": 152000000000,
         "priceFactory": 113550000000,
-        "change": -9000000000,
-        "changePercent": -5.59,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۱,۳۵۵,۰۰۰,۰۰۰"
@@ -6015,8 +6043,8 @@
         "url": null,
         "priceMarket": 156000000000,
         "priceFactory": null,
-        "change": -9000000000,
-        "changePercent": -5.45,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۵,۶۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -6087,8 +6115,8 @@
         "url": null,
         "priceMarket": 138000000000,
         "priceFactory": 29958000000,
-        "change": 9000000000,
-        "changePercent": 6.98,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۳,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۹۹۵,۸۰۰,۰۰۰"
@@ -6415,8 +6443,8 @@
         "url": null,
         "priceMarket": 129000000000,
         "priceFactory": 101000000000,
-        "change": -1000000000,
-        "changePercent": -0.77,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۲,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۰,۱۰۰,۰۰۰,۰۰۰"
@@ -6473,8 +6501,8 @@
         "url": null,
         "priceMarket": 184000000000,
         "priceFactory": 148000000000,
-        "change": 2000000000,
-        "changePercent": 1.1,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۸,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۴,۸۰۰,۰۰۰,۰۰۰"
@@ -6557,8 +6585,8 @@
         "url": null,
         "priceMarket": 134100000000,
         "priceFactory": 66800000000,
-        "change": -900000000,
-        "changePercent": -0.67,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۳,۴۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۶۸۰,۰۰۰,۰۰۰"
@@ -6585,8 +6613,8 @@
         "url": null,
         "priceMarket": 714000000000,
         "priceFactory": 420000000000,
-        "change": 9000000000,
-        "changePercent": 1.28,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷۱,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴۲,۰۰۰,۰۰۰,۰۰۰"
@@ -6599,8 +6627,8 @@
         "url": null,
         "priceMarket": 959000000000,
         "priceFactory": null,
-        "change": 9000000000,
-        "changePercent": 0.95,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹۵,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -6687,8 +6715,8 @@
         "url": null,
         "priceMarket": 245000000000,
         "priceFactory": null,
-        "change": 5000000000,
-        "changePercent": 2.08,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -6891,8 +6919,8 @@
         "url": null,
         "priceMarket": 164000000000,
         "priceFactory": 126800000000,
-        "change": 4000000000,
-        "changePercent": 2.5,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۶,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۲,۶۸۰,۰۰۰,۰۰۰"
@@ -7007,8 +7035,8 @@
         "url": null,
         "priceMarket": 92000000000,
         "priceFactory": null,
-        "change": 5500000000,
-        "changePercent": 6.36,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -7021,8 +7049,8 @@
         "url": null,
         "priceMarket": 78000000000,
         "priceFactory": null,
-        "change": 2000000000,
-        "changePercent": 2.63,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -7063,8 +7091,8 @@
         "url": null,
         "priceMarket": 188000000000,
         "priceFactory": null,
-        "change": 4000000000,
-        "changePercent": 2.17,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۸,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -7108,12 +7136,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140865/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%88%D8%A7%D9%86%D8%AA-%D8%A2%D8%B1%DB%8C%D8%B3%D8%A7%D9%86-2-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 22830000000,
-        "priceFactory": 20264000000,
-        "change": 30000000,
-        "changePercent": 0.13,
+        "priceFactory": 21810000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۲۸۳,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۲۶,۴۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۱۸۱,۰۰۰,۰۰۰"
       },
       {
         "id": "وانت-آریسان-مانیتور",
@@ -7122,12 +7150,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 23350000000,
-        "priceFactory": 20500000000,
-        "change": -50000000,
-        "changePercent": -0.21,
+        "priceFactory": 22110000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۳۳۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۵۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۲۱۱,۰۰۰,۰۰۰"
       },
       {
         "id": "سورن-TU5P",
@@ -7136,12 +7164,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/143500/%D8%B3%D9%85%D9%86%D8%AF-%D8%B3%D9%88%D8%B1%D9%86-%D8%A8%D8%A7-%D9%85%D9%88%D8%AA%D9%88%D8%B1-TU5P-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%A2%DB%8C%D8%AF-+-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA/",
         "priceMarket": 34550000000,
-        "priceFactory": 19313700000,
-        "change": 50000000,
-        "changePercent": 0.14,
+        "priceFactory": 23810000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۴۵۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۳۱,۳۷۰,۰۰۰"
+        "rawPriceFactory": "۲,۳۸۱,۰۰۰,۰۰۰"
       },
       {
         "id": "سورن-XU7P-رینگ-فولادی",
@@ -7150,12 +7178,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140866/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-XU7P-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 27800000000,
-        "priceFactory": 17250000000,
-        "change": 430000000,
-        "changePercent": 1.57,
-        "status": "available",
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "coming-soon",
         "rawPriceMarket": "۲,۷۸۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۷۲۵,۰۰۰,۰۰۰"
+        "rawPriceFactory": "به زودی"
       },
       {
         "id": "سورن-XU7P",
@@ -7165,8 +7193,8 @@
         "url": null,
         "priceMarket": 28400000000,
         "priceFactory": null,
-        "change": 400000000,
-        "changePercent": 1.43,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۲,۸۴۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -7178,12 +7206,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140867/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 36000000000,
-        "priceFactory": 19241000000,
-        "change": 300000000,
-        "changePercent": 0.84,
+        "priceFactory": 24580000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۶۰۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۲۴,۱۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۴۵۸,۰۰۰,۰۰۰"
       },
       {
         "id": "سورن-پلاس-دوگانه-سوز-کپسول-بزرگ",
@@ -7193,8 +7221,8 @@
         "url": "https://www.iranjib.ir/shownews/140867/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%86-%D9%BE%D9%84%D8%A7%D8%B3-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 37500000000,
         "priceFactory": null,
-        "change": 400000000,
-        "changePercent": 1.08,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۳,۷۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -7206,12 +7234,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 35800000000,
-        "priceFactory": 20826000000,
-        "change": 200000000,
-        "changePercent": 0.56,
+        "priceFactory": 29440000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۵۸۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۸۲,۶۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۹۴۴,۰۰۰,۰۰۰"
       },
       {
         "id": "دنا-پلاس-MT6",
@@ -7220,12 +7248,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 36580000000,
-        "priceFactory": 21727000000,
-        "change": 330000000,
-        "changePercent": 0.91,
+        "priceFactory": 30150000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۶۵۸,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۱۷۲,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۰۱۵,۰۰۰,۰۰۰"
       },
       {
         "id": "دنا-پلاس-اتوماتیک",
@@ -7234,12 +7262,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140864/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AF%D9%86%D8%A7%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A2%D9%BE%D8%B4%D9%86%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 48050000000,
-        "priceFactory": 26110000000,
-        "change": 50000000,
-        "changePercent": 0.1,
+        "priceFactory": 36760000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۸۰۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۶۱۱,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۶۷۶,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-موتور-TU3",
@@ -7248,12 +7276,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140868/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU3-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 28800000000,
-        "priceFactory": 17400000000,
+        "priceFactory": null,
         "change": 0,
         "changePercent": 0,
-        "status": "available",
+        "status": "discontinued",
         "rawPriceMarket": "۲,۸۸۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۷۴۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "توقف تولید"
       },
       {
         "id": "پژو-207-دنده-ای-هیدرولیک",
@@ -7262,12 +7290,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140869/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9)/",
         "priceMarket": 32110000000,
-        "priceFactory": 17920000000,
-        "change": 510000000,
-        "changePercent": 1.61,
-        "status": "available",
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "discontinued",
         "rawPriceMarket": "۳,۲۱۱,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۷۹۲,۰۰۰,۰۰۰"
+        "rawPriceFactory": "توقف تولید"
       },
       {
         "id": "پژو-207-دنده-ای-برقی",
@@ -7276,12 +7304,12 @@
         "group": "domestic",
         "url": null,
         "priceMarket": 34130000000,
-        "priceFactory": 18477000000,
-        "change": -170000000,
-        "changePercent": -0.5,
+        "priceFactory": 25710000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۴۱۳,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۸۴۷,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۵۷۱,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-دنده-ای-پانوراما-رینگ-فولادی",
@@ -7290,12 +7318,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140870/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%BE%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7)/",
         "priceMarket": 37200000000,
-        "priceFactory": 19210000000,
+        "priceFactory": 26690000000,
         "change": 0,
         "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۷۲۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۲۱,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۶۶۹,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-دنده-ای-پانوراما",
@@ -7304,12 +7332,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140870/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%AF%D8%B3%D8%AA%DB%8C-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D9%BE%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7)/",
         "priceMarket": 38200000000,
-        "priceFactory": 19670000000,
-        "change": 300000000,
-        "changePercent": 0.79,
+        "priceFactory": 27030000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۸۲۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۹۶۷,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۷۰۳,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-اتوماتیک",
@@ -7318,12 +7346,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140871/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D8%B3%D9%82%D9%81-%D9%81%D9%84%D8%B2)/",
         "priceMarket": 47500000000,
-        "priceFactory": 21770000000,
-        "change": 700000000,
-        "changePercent": 1.5,
+        "priceFactory": 30680000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۷۵۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۱۷۷,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۰۶۸,۰۰۰,۰۰۰"
       },
       {
         "id": "پژو-207-اتوماتیک-پانوراما",
@@ -7332,12 +7360,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140872/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DA%98%D9%88-207-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-TU5-%D9%BE%D9%84%D8%A7%D8%B3-(%D8%B3%D9%82%D9%81-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C)/",
         "priceMarket": 49200000000,
-        "priceFactory": 22260000000,
-        "change": -400000000,
-        "changePercent": -0.81,
+        "priceFactory": 31290000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۹۲۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۲۲۶,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۱۲۹,۰۰۰,۰۰۰"
       },
       {
         "id": "راناپلاس",
@@ -7346,12 +7374,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/137641/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B1%D8%A7%D9%86%D8%A7-%D9%BE%D9%84%D8%A7%D8%B3-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%85%D9%88%D8%AA%D9%88%D8%B1-TU5P/",
         "priceMarket": 27900000000,
-        "priceFactory": 16227000000,
-        "change": 100000000,
-        "changePercent": 0.36,
+        "priceFactory": 21450000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۷۹۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۱,۶۲۲,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۱۴۵,۰۰۰,۰۰۰"
       },
       {
         "id": "تارا-دستی-V1",
@@ -7360,12 +7388,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140943/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%D8%A7-6-%D8%B3%D8%B1%D8%B9%D8%AA%D9%87-%D8%AF%D8%B3%D8%AA%DB%8C-V1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 33900000000,
-        "priceFactory": 20637000000,
-        "change": 450000000,
-        "changePercent": 1.35,
+        "priceFactory": 29010000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۳۹۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۰۶۳,۷۰۰,۰۰۰"
+        "rawPriceFactory": "۲,۹۰۱,۰۰۰,۰۰۰"
       },
       {
         "id": "تارا-اتوماتیک-V4",
@@ -7377,9 +7405,9 @@
         "priceFactory": null,
         "change": 0,
         "changePercent": 0,
-        "status": "not-selling",
+        "status": "discontinued",
         "rawPriceMarket": "۴,۵۳۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف فروش"
+        "rawPriceFactory": "توقف تولید"
       },
       {
         "id": "تارا-اتوماتیک-توربو",
@@ -7388,12 +7416,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/143028/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%AA%D9%88%D8%B1%D8%A8%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
         "priceMarket": 48000000000,
-        "priceFactory": 27400000000,
-        "change": -1400000000,
-        "changePercent": -2.83,
+        "priceFactory": 38650000000,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۸۰۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۲,۷۴۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "۳,۸۶۵,۰۰۰,۰۰۰"
       },
       {
         "id": "هایما-اس-5-S5-پرو",
@@ -7402,12 +7430,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/134549/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%87%D8%A7%DB%8C%D9%85%D8%A7-S5-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A8%D8%A7-%D8%A2%D9%BE%D8%B4%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF/",
         "priceMarket": 60000000000,
-        "priceFactory": null,
-        "change": -800000000,
-        "changePercent": -1.32,
-        "status": "discontinued",
+        "priceFactory": 40790000000,
+        "change": 0,
+        "changePercent": 0,
+        "status": "available",
         "rawPriceMarket": "۶,۰۰۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف تولید"
+        "rawPriceFactory": "۴,۰۷۹,۰۰۰,۰۰۰"
       },
       {
         "id": "هایما-اس-7-S7-پرو",
@@ -7417,8 +7445,8 @@
         "url": "https://www.iranjib.ir/shownews/126838//t",
         "priceMarket": 78100000000,
         "priceFactory": null,
-        "change": 2600000000,
-        "changePercent": 3.44,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۷,۸۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -7430,12 +7458,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140945/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%DB%8C%E2%80%8C%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 84500000000,
-        "priceFactory": null,
-        "change": -100000000,
-        "changePercent": -0.12,
-        "status": "discontinued",
+        "priceFactory": 49410000000,
+        "change": 0,
+        "changePercent": 0,
+        "status": "available",
         "rawPriceMarket": "۸,۴۵۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف تولید"
+        "rawPriceFactory": "۴,۹۴۱,۰۰۰,۰۰۰"
       },
       {
         "id": "هایما-7X",
@@ -7444,12 +7472,12 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/113674/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88:-%D9%87%D8%A7%D9%8A%D9%85%D8%A7-7X/",
         "priceMarket": 71150000000,
-        "priceFactory": null,
+        "priceFactory": 55940000000,
         "change": 0,
         "changePercent": 0,
-        "status": "discontinued",
+        "status": "available",
         "rawPriceMarket": "۷,۱۱۵,۰۰۰,۰۰۰",
-        "rawPriceFactory": "توقف تولید"
+        "rawPriceFactory": "۵,۵۹۴,۰۰۰,۰۰۰"
       },
       {
         "id": "پیکاپ-فوتون-اتوماتیک",
@@ -7472,12 +7500,26 @@
         "group": "domestic",
         "url": "https://www.iranjib.ir/shownews/140944/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%DB%8C%E2%80%8C%D8%B1%D8%A7-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88/",
         "priceMarket": 60500000000,
-        "priceFactory": 32000000000,
-        "change": 200000000,
-        "changePercent": 0.33,
-        "status": "available",
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "discontinued",
         "rawPriceMarket": "۶,۰۵۰,۰۰۰,۰۰۰",
-        "rawPriceFactory": "۳,۲۰۰,۰۰۰,۰۰۰"
+        "rawPriceFactory": "توقف تولید"
+      },
+      {
+        "id": "سفیر-R7",
+        "name": "سفیر R7",
+        "category": "ایران خودرو",
+        "group": "domestic",
+        "url": "https://www.iranjib.ir/shownews/150648/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D9%81%DB%8C%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
+        "priceMarket": 85390000000,
+        "priceFactory": null,
+        "change": 0,
+        "changePercent": 0,
+        "status": "coming-soon",
+        "rawPriceMarket": "به زودی",
+        "rawPriceFactory": "۸,۵۳۹,۰۰۰,۰۰۰"
       },
       {
         "id": "سهند-S",
@@ -7501,8 +7543,8 @@
         "url": null,
         "priceMarket": 28900000000,
         "priceFactory": null,
-        "change": -100000000,
-        "changePercent": -0.34,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۲,۸۹۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -7515,8 +7557,8 @@
         "url": "https://www.iranjib.ir/shownews/138966/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B7%D9%84%D8%B3-S-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
         "priceMarket": 21400000000,
         "priceFactory": 15440000000,
-        "change": -200000000,
-        "changePercent": -0.93,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۱۴۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۴۴,۰۰۰,۰۰۰"
@@ -7571,8 +7613,8 @@
         "url": "https://www.iranjib.ir/shownews/141011//t",
         "priceMarket": 20980000000,
         "priceFactory": 15590000000,
-        "change": -20000000,
-        "changePercent": -0.1,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۹۸,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۵۹,۰۰۰,۰۰۰"
@@ -7585,8 +7627,8 @@
         "url": "https://www.iranjib.ir/shownews/141012/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7-S-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%B2-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 24300000000,
         "priceFactory": 16030000000,
-        "change": -200000000,
-        "changePercent": -0.82,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۴۳۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۶۰۳,۰۰۰,۰۰۰"
@@ -7613,8 +7655,8 @@
         "url": null,
         "priceMarket": 20480000000,
         "priceFactory": 10450000000,
-        "change": 20000000,
-        "changePercent": 0.1,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۴۸,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۰۴۵,۰۰۰,۰۰۰"
@@ -7627,8 +7669,8 @@
         "url": null,
         "priceMarket": 20370000000,
         "priceFactory": 15270000000,
-        "change": -60000000,
-        "changePercent": -0.29,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۳۷,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۲۷,۰۰۰,۰۰۰"
@@ -7641,8 +7683,8 @@
         "url": null,
         "priceMarket": 20500000000,
         "priceFactory": 15370000000,
-        "change": -30000000,
-        "changePercent": -0.15,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۰۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۵۳۷,۰۰۰,۰۰۰"
@@ -7683,8 +7725,8 @@
         "url": "https://www.iranjib.ir/shownews/95044/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D9%88-%D8%B1%D9%81%D8%A7%D9%87%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 32270000000,
         "priceFactory": 22650000000,
-        "change": -130000000,
-        "changePercent": -0.4,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۲۲۷,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۲۶۵,۰۰۰,۰۰۰"
@@ -7697,8 +7739,8 @@
         "url": null,
         "priceMarket": 35450000000,
         "priceFactory": 22890000000,
-        "change": -450000000,
-        "changePercent": -1.25,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۵۴۵,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۲۸۹,۰۰۰,۰۰۰"
@@ -7711,8 +7753,8 @@
         "url": "https://www.iranjib.ir/shownews/107626/saipa-shahin/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 36900000000,
         "priceFactory": 25660000000,
-        "change": 800000000,
-        "changePercent": 2.22,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۶۹۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۵۶۶,۰۰۰,۰۰۰"
@@ -7739,8 +7781,8 @@
         "url": null,
         "priceMarket": 34100000000,
         "priceFactory": 14590000000,
-        "change": 200000000,
-        "changePercent": 0.59,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۴۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۴۵۹,۰۰۰,۰۰۰"
@@ -7753,8 +7795,8 @@
         "url": "https://www.iranjib.ir/shownews/136026/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%BE%D8%B1%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%86%D8%AA-151-%D8%AC%D8%AF%DB%8C%D8%AF-(%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%DB%8C%D8%A7%D9%81%D8%AA%D9%87)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 18100000000,
         "priceFactory": 14100000000,
-        "change": -20000000,
-        "changePercent": -0.11,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱,۸۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۴۱۰,۰۰۰,۰۰۰"
@@ -7767,8 +7809,8 @@
         "url": null,
         "priceMarket": 18290000000,
         "priceFactory": 14400000000,
-        "change": -10000000,
-        "changePercent": -0.05,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱,۸۲۹,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱,۴۴۰,۰۰۰,۰۰۰"
@@ -7781,8 +7823,8 @@
         "url": null,
         "priceMarket": 28600000000,
         "priceFactory": 25000000000,
-        "change": -500000000,
-        "changePercent": -1.72,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲,۸۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۵۰۰,۰۰۰,۰۰۰"
@@ -7795,8 +7837,8 @@
         "url": "https://www.iranjib.ir/shownews/140959/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS55-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(441P)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 30000000000,
         "priceFactory": 26900000000,
-        "change": -700000000,
-        "changePercent": -2.28,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۶۹۰,۰۰۰,۰۰۰"
@@ -7823,8 +7865,8 @@
         "url": "https://www.iranjib.ir/shownews/136938/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS35-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(421P)-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 67500000000,
         "priceFactory": 33040000000,
-        "change": 1600000000,
-        "changePercent": 2.43,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶,۷۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۳۰۴,۰۰۰,۰۰۰"
@@ -7837,8 +7879,8 @@
         "url": "https://www.iranjib.ir/shownews/140958/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%86%D8%A7%D9%86%DA%AF%D8%A7%D9%86-CS55-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-(441P)-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 88000000000,
         "priceFactory": 37920000000,
-        "change": -500000000,
-        "changePercent": -0.56,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۷۹۲,۰۰۰,۰۰۰"
@@ -7851,8 +7893,8 @@
         "url": null,
         "priceMarket": 93000000000,
         "priceFactory": 58190000000,
-        "change": 400000000,
-        "changePercent": 0.43,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۳۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵,۸۱۹,۰۰۰,۰۰۰"
@@ -7865,8 +7907,8 @@
         "url": "https://www.iranjib.ir/shownews/146730/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%B3%DB%8C%D8%AA%D8%B1%D9%88%D8%A6%D9%86-C3-XR-V1-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7/",
         "priceMarket": 59500000000,
         "priceFactory": 33893000000,
-        "change": 500000000,
-        "changePercent": 0.85,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵,۹۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۳۸۹,۳۰۰,۰۰۰"
@@ -7879,8 +7921,8 @@
         "url": null,
         "priceMarket": 47600000000,
         "priceFactory": 44000000000,
-        "change": 200000000,
-        "changePercent": 0.42,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۴,۷۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۴۰۰,۰۰۰,۰۰۰"
@@ -7949,8 +7991,8 @@
         "url": null,
         "priceMarket": 61000000000,
         "priceFactory": null,
-        "change": 1000000000,
-        "changePercent": 1.67,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۶,۱۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -7963,8 +8005,8 @@
         "url": "https://www.iranjib.ir/shownews/118877/gt/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D8%B1%DB%8C%D8%B2%D9%886-%D8%AC%DB%8C-%D8%AA%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 78000000000,
         "priceFactory": 43200000000,
-        "change": 1000000000,
-        "changePercent": 1.3,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۳۲۰,۰۰۰,۰۰۰"
@@ -7977,8 +8019,8 @@
         "url": null,
         "priceMarket": 109000000000,
         "priceFactory": 62540000000,
-        "change": 500000000,
-        "changePercent": 0.46,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۲۵۴,۰۰۰,۰۰۰"
@@ -7991,8 +8033,8 @@
         "url": "https://www.iranjib.ir/shownews/128565/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AA%DB%8C%DA%AF%D9%88-7-%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3-%D8%AF%D9%88-%D8%AF%DB%8C%D9%81%D8%B1%D8%A7%D9%86%D8%B3%DB%8C%D9%84-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 92600000000,
         "priceFactory": 55530000000,
-        "change": 100000000,
-        "changePercent": 0.11,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۲۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵,۵۵۳,۰۰۰,۰۰۰"
@@ -8019,8 +8061,8 @@
         "url": null,
         "priceMarket": 86800000000,
         "priceFactory": 51750000000,
-        "change": 1300000000,
-        "changePercent": 1.52,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۶۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵,۱۷۵,۰۰۰,۰۰۰"
@@ -8033,8 +8075,8 @@
         "url": null,
         "priceMarket": 81700000000,
         "priceFactory": 72500000000,
-        "change": -1900000000,
-        "changePercent": -2.27,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۱۷۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۷,۲۵۰,۰۰۰,۰۰۰"
@@ -8061,8 +8103,8 @@
         "url": "https://www.iranjib.ir/shownews/141399/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AA%DB%8C%DA%AF%D9%88-8-%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3-(F8)/",
         "priceMarket": 121500000000,
         "priceFactory": 71480000000,
-        "change": -3500000000,
-        "changePercent": -2.8,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۲,۱۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۷,۱۴۸,۰۰۰,۰۰۰"
@@ -8089,8 +8131,8 @@
         "url": null,
         "priceMarket": 95000000000,
         "priceFactory": 62470000000,
-        "change": 1100000000,
-        "changePercent": 1.17,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۵۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۲۴۷,۰۰۰,۰۰۰"
@@ -8103,8 +8145,8 @@
         "url": "https://www.iranjib.ir/shownews/127399/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C%D9%85-TXL-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/",
         "priceMarket": 126500000000,
         "priceFactory": null,
-        "change": -1000000000,
-        "changePercent": -0.78,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۱۲,۶۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -8117,8 +8159,8 @@
         "url": "https://www.iranjib.ir/shownews/122471/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C%D9%85-VX-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
         "priceMarket": 171200000000,
         "priceFactory": 94840000000,
-        "change": 200000000,
-        "changePercent": 0.12,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۷,۱۲۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۹,۴۸۴,۰۰۰,۰۰۰"
@@ -8187,8 +8229,8 @@
         "url": "https://www.iranjib.ir/shownews/125335/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%DB%8C-%D8%A7%D9%85-%D8%B3%DB%8C-%D8%A7%DB%8C%DA%AF%D9%84-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
         "priceMarket": 37750000000,
         "priceFactory": 24820000000,
-        "change": 50000000,
-        "changePercent": 0.13,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳,۷۷۵,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۴۸۲,۰۰۰,۰۰۰"
@@ -8201,8 +8243,8 @@
         "url": "https://www.iranjib.ir/shownews/98497/KMC/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D9%88-%D8%B1%D9%81%D8%A7%D9%87%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AC%DA%A9-J7-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
         "priceMarket": 78300000000,
         "priceFactory": 45720000000,
-        "change": 800000000,
-        "changePercent": 1.03,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷,۸۳۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۵۷۲,۰۰۰,۰۰۰"
@@ -8243,8 +8285,8 @@
         "url": "https://www.iranjib.ir/shownews/118035/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%BE%DB%8C%DA%A9%D8%A7%D9%BE-KMC-T9-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
         "priceMarket": 105700000000,
         "priceFactory": 65000000000,
-        "change": 700000000,
-        "changePercent": 0.67,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۵۷۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۵۰۰,۰۰۰,۰۰۰"
@@ -8257,8 +8299,8 @@
         "url": null,
         "priceMarket": 62100000000,
         "priceFactory": 39300000000,
-        "change": -100000000,
-        "changePercent": -0.16,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶,۲۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۹۳۰,۰۰۰,۰۰۰"
@@ -8271,8 +8313,8 @@
         "url": null,
         "priceMarket": 84900000000,
         "priceFactory": 64580000000,
-        "change": 800000000,
-        "changePercent": 0.95,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۸,۴۹۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۴۵۸,۰۰۰,۰۰۰"
@@ -8285,8 +8327,8 @@
         "url": "https://www.iranjib.ir/shownews/119676/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%81%DB%8C%D8%AF%D9%84%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B1%D8%B3%D8%AA%DB%8C%DA%98-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1/",
         "priceMarket": 107700000000,
         "priceFactory": 75360000000,
-        "change": -800000000,
-        "changePercent": -0.74,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۷۷۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۷,۵۳۶,۰۰۰,۰۰۰"
@@ -8383,8 +8425,8 @@
         "url": null,
         "priceMarket": 140000000000,
         "priceFactory": 61730000000,
-        "change": 4000000000,
-        "changePercent": 2.94,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۴,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۱۷۳,۰۰۰,۰۰۰"
@@ -8397,8 +8439,8 @@
         "url": "https://www.iranjib.ir/shownews/140338/%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%88-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%A2%DB%8C%D8%AF/",
         "priceMarket": 53600000000,
         "priceFactory": 33750000000,
-        "change": 400000000,
-        "changePercent": 0.75,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵,۳۶۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳,۳۷۵,۰۰۰,۰۰۰"
@@ -8411,8 +8453,8 @@
         "url": "https://www.iranjib.ir/shownews/143791/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%87%D8%A7%D9%88%D8%A7%D9%84-H9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%B1%D8%B6%D9%87-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/",
         "priceMarket": 168000000000,
         "priceFactory": 140520000000,
-        "change": -1000000000,
-        "changePercent": -0.59,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۶,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۴,۰۵۲,۰۰۰,۰۰۰"
@@ -8425,8 +8467,8 @@
         "url": null,
         "priceMarket": 52800000000,
         "priceFactory": null,
-        "change": 100000000,
-        "changePercent": 0.19,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۵,۲۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -8467,8 +8509,8 @@
         "url": null,
         "priceMarket": 54800000000,
         "priceFactory": null,
-        "change": -1200000000,
-        "changePercent": -2.14,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۵,۴۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -8509,8 +8551,8 @@
         "url": null,
         "priceMarket": 64000000000,
         "priceFactory": 46280000000,
-        "change": 500000000,
-        "changePercent": 0.79,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴,۶۲۸,۰۰۰,۰۰۰"
@@ -8523,8 +8565,8 @@
         "url": null,
         "priceMarket": 85100000000,
         "priceFactory": null,
-        "change": -400000000,
-        "changePercent": -0.47,
+        "change": 0,
+        "changePercent": 0,
         "status": "discontinued",
         "rawPriceMarket": "۸,۵۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف تولید"
@@ -8551,8 +8593,8 @@
         "url": null,
         "priceMarket": 92300000000,
         "priceFactory": null,
-        "change": 1500000000,
-        "changePercent": 1.65,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۹,۲۳۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -8791,8 +8833,8 @@
         "url": null,
         "priceMarket": 180000000000,
         "priceFactory": null,
-        "change": 7000000000,
-        "changePercent": 4.05,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۸,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -8805,8 +8847,8 @@
         "url": null,
         "priceMarket": 244000000000,
         "priceFactory": null,
-        "change": 9000000000,
-        "changePercent": 3.83,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۴,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -8889,8 +8931,8 @@
         "url": null,
         "priceMarket": 101800000000,
         "priceFactory": 105150000000,
-        "change": -1700000000,
-        "changePercent": -1.64,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۰,۱۸۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۰,۵۱۵,۰۰۰,۰۰۰"
@@ -8959,8 +9001,8 @@
         "url": null,
         "priceMarket": 532000000000,
         "priceFactory": 277000000000,
-        "change": -9000000000,
-        "changePercent": -1.66,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵۳,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲۷,۷۰۰,۰۰۰,۰۰۰"
@@ -8973,8 +9015,8 @@
         "url": null,
         "priceMarket": 560000000000,
         "priceFactory": 292000000000,
-        "change": -7000000000,
-        "changePercent": -1.23,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵۶,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲۹,۲۰۰,۰۰۰,۰۰۰"
@@ -8987,8 +9029,8 @@
         "url": null,
         "priceMarket": 646000000000,
         "priceFactory": 370000000000,
-        "change": 6000000000,
-        "changePercent": 0.94,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۶۴,۶۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۳۷,۰۰۰,۰۰۰,۰۰۰"
@@ -9001,8 +9043,8 @@
         "url": null,
         "priceMarket": 790000000000,
         "priceFactory": 570000000000,
-        "change": 9000000000,
-        "changePercent": 1.15,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷۹,۰۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۵۷,۰۰۰,۰۰۰,۰۰۰"
@@ -9015,8 +9057,8 @@
         "url": null,
         "priceMarket": 529000000000,
         "priceFactory": 270000000000,
-        "change": 9000000000,
-        "changePercent": 1.73,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۵۲,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲۷,۰۰۰,۰۰۰,۰۰۰"
@@ -9141,8 +9183,8 @@
         "url": null,
         "priceMarket": 193500000000,
         "priceFactory": 125000000000,
-        "change": -1000000000,
-        "changePercent": -0.51,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۹,۳۵۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۲,۵۰۰,۰۰۰,۰۰۰"
@@ -9155,8 +9197,8 @@
         "url": null,
         "priceMarket": 202000000000,
         "priceFactory": null,
-        "change": -5000000000,
-        "changePercent": -2.42,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۲۰,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -9169,8 +9211,8 @@
         "url": null,
         "priceMarket": 263000000000,
         "priceFactory": null,
-        "change": 8000000000,
-        "changePercent": 3.14,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۶,۳۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -9211,8 +9253,8 @@
         "url": null,
         "priceMarket": 248000000000,
         "priceFactory": null,
-        "change": 4000000000,
-        "changePercent": 1.64,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۴,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -9309,8 +9351,8 @@
         "url": null,
         "priceMarket": 297000000000,
         "priceFactory": null,
-        "change": 7000000000,
-        "changePercent": 2.41,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۲۹,۷۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -9323,8 +9365,8 @@
         "url": null,
         "priceMarket": 312000000000,
         "priceFactory": null,
-        "change": 9000000000,
-        "changePercent": 2.97,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۳۱,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -9365,8 +9407,8 @@
         "url": null,
         "priceMarket": 145000000000,
         "priceFactory": null,
-        "change": -7000000000,
-        "changePercent": -4.61,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۱۴,۵۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -9379,8 +9421,8 @@
         "url": null,
         "priceMarket": 152000000000,
         "priceFactory": null,
-        "change": -8000000000,
-        "changePercent": -5,
+        "change": 0,
+        "changePercent": 0,
         "status": "coming-soon",
         "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "به زودی"
@@ -9463,8 +9505,8 @@
         "url": null,
         "priceMarket": 114000000000,
         "priceFactory": 135000000000,
-        "change": 4000000000,
-        "changePercent": 3.64,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۱,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۳,۵۰۰,۰۰۰,۰۰۰"
@@ -9519,8 +9561,8 @@
         "url": null,
         "priceMarket": 152000000000,
         "priceFactory": 113550000000,
-        "change": -9000000000,
-        "changePercent": -5.59,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۱,۳۵۵,۰۰۰,۰۰۰"
@@ -9533,8 +9575,8 @@
         "url": null,
         "priceMarket": 156000000000,
         "priceFactory": null,
-        "change": -9000000000,
-        "changePercent": -5.45,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۵,۶۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -9603,8 +9645,8 @@
         "url": null,
         "priceMarket": 138000000000,
         "priceFactory": 29958000000,
-        "change": 9000000000,
-        "changePercent": 6.98,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۳,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۲,۹۹۵,۸۰۰,۰۰۰"
@@ -9925,8 +9967,8 @@
         "url": null,
         "priceMarket": 129000000000,
         "priceFactory": 101000000000,
-        "change": -1000000000,
-        "changePercent": -0.77,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۲,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۰,۱۰۰,۰۰۰,۰۰۰"
@@ -9981,8 +10023,8 @@
         "url": null,
         "priceMarket": 184000000000,
         "priceFactory": 148000000000,
-        "change": 2000000000,
-        "changePercent": 1.1,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۸,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۴,۸۰۰,۰۰۰,۰۰۰"
@@ -10065,8 +10107,8 @@
         "url": null,
         "priceMarket": 134100000000,
         "priceFactory": 66800000000,
-        "change": -900000000,
-        "changePercent": -0.67,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۳,۴۱۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۶,۶۸۰,۰۰۰,۰۰۰"
@@ -10093,8 +10135,8 @@
         "url": null,
         "priceMarket": 714000000000,
         "priceFactory": 420000000000,
-        "change": 9000000000,
-        "changePercent": 1.28,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷۱,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۴۲,۰۰۰,۰۰۰,۰۰۰"
@@ -10107,8 +10149,8 @@
         "url": null,
         "priceMarket": 959000000000,
         "priceFactory": null,
-        "change": 9000000000,
-        "changePercent": 0.95,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹۵,۹۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "----"
@@ -10191,8 +10233,8 @@
         "url": null,
         "priceMarket": 245000000000,
         "priceFactory": null,
-        "change": 5000000000,
-        "changePercent": 2.08,
+        "change": 0,
+        "changePercent": 0,
         "status": "not-selling",
         "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "توقف فروش"
@@ -10387,8 +10429,8 @@
         "url": null,
         "priceMarket": 164000000000,
         "priceFactory": 126800000000,
-        "change": 4000000000,
-        "changePercent": 2.5,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۶,۴۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "۱۲,۶۸۰,۰۰۰,۰۰۰"
@@ -10499,8 +10541,8 @@
         "url": null,
         "priceMarket": 92000000000,
         "priceFactory": null,
-        "change": 5500000000,
-        "changePercent": 6.36,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۹,۲۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -10513,8 +10555,8 @@
         "url": null,
         "priceMarket": 78000000000,
         "priceFactory": null,
-        "change": 2000000000,
-        "changePercent": 2.63,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۷,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
@@ -10555,8 +10597,8 @@
         "url": null,
         "priceMarket": 188000000000,
         "priceFactory": null,
-        "change": 4000000000,
-        "changePercent": 2.17,
+        "change": 0,
+        "changePercent": 0,
         "status": "available",
         "rawPriceMarket": "۱۸,۸۰۰,۰۰۰,۰۰۰",
         "rawPriceFactory": "---"
