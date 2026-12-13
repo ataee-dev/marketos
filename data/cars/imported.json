@@ -2,8 +2,8 @@
   "group": "imported",
   "label": "خودروهای وارداتی",
   "url": "https://www.iranjib.ir/showgroup/46/",
-  "updated": "2026-12-12T21:50:18.079Z",
-  "updatedTehran": "۱۴۰۵/۹/۲۱, ۲۱:۵۰:۱۸",
+  "updated": "2026-12-13T21:06:38.764Z",
+  "updatedTehran": "۱۴۰۵/۹/۲۲, ۲۱:۰۶:۳۸",
   "count": 143,
   "withUrl": 1,
   "error": null,
@@ -70,12 +70,12 @@
       "category": "بی‌ام‌و - Bmw",
       "group": "imported",
       "url": null,
-      "priceMarket": 204000000000,
+      "priceMarket": 195000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۲۰,۴۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۹,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     },
     {
@@ -462,12 +462,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 96000000000,
+      "priceMarket": 96500000000,
       "priceFactory": 89500000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۹,۶۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۹,۶۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۸,۹۵۰,۰۰۰,۰۰۰"
     },
     {
@@ -728,12 +728,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 293000000000,
+      "priceMarket": 290000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۲۹,۳۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۲۹,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "----"
     },
     {
@@ -742,12 +742,12 @@
       "category": "تویوتا - Toyota",
       "group": "imported",
       "url": null,
-      "priceMarket": 309000000000,
+      "priceMarket": 305000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۳۰,۹۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۳۰,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     },
     {
@@ -826,12 +826,12 @@
       "category": "هیوندای - Hyundai",
       "group": "imported",
       "url": null,
-      "priceMarket": 135000000000,
+      "priceMarket": 132000000000,
       "priceFactory": 132000000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۳,۵۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۳,۲۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۳,۲۰۰,۰۰۰,۰۰۰"
     },
     {
@@ -840,12 +840,12 @@
       "category": "هیوندای - Hyundai",
       "group": "imported",
       "url": null,
-      "priceMarket": 135000000000,
+      "priceMarket": 137500000000,
       "priceFactory": 134900000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۳,۵۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۳,۷۵۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۳,۴۹۰,۰۰۰,۰۰۰"
     },
     {
@@ -1330,12 +1330,12 @@
       "category": "فولکس‌واگن - Volkswagen",
       "group": "imported",
       "url": null,
-      "priceMarket": 125000000000,
+      "priceMarket": 130000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "not-selling",
-      "rawPriceMarket": "۱۲,۵۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۳,۰۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "توقف فروش"
     },
     {
@@ -1428,12 +1428,12 @@
       "category": "نیسان - Nissan",
       "group": "imported",
       "url": null,
-      "priceMarket": 90000000000,
+      "priceMarket": 93000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "coming-soon",
-      "rawPriceMarket": "۹,۰۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۹,۳۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "به زودی"
     },
     {
@@ -1540,12 +1540,12 @@
       "category": "گریت وال - Great Wall",
       "group": "imported",
       "url": "https://www.iranjib.ir/shownews/127420/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D9%81%D9%86%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AA%D8%A7%D9%86%DA%A9-300-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF/",
-      "priceMarket": 182500000000,
+      "priceMarket": 184000000000,
       "priceFactory": 62950000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۸,۲۵۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۸,۴۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۶,۲۹۵,۰۰۰,۰۰۰"
     },
     {
@@ -1918,12 +1918,12 @@
       "category": "بی‌وای‌دی - BYD",
       "group": "imported",
       "url": null,
-      "priceMarket": 92000000000,
+      "priceMarket": 91200000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۹,۲۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۹,۱۲۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     },
     {
@@ -1932,12 +1932,12 @@
       "category": "بی‌وای‌دی - BYD",
       "group": "imported",
       "url": null,
-      "priceMarket": 78500000000,
+      "priceMarket": 77000000000,
       "priceFactory": null,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۷,۸۵۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۷,۷۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "---"
     },
     {
@@ -2002,12 +2002,12 @@
       "category": "بی‌وای‌دی - BYD",
       "group": "imported",
       "url": null,
-      "priceMarket": 158000000000,
+      "priceMarket": 157800000000,
       "priceFactory": 103290000000,
       "change": 0,
       "changePercent": 0,
       "status": "available",
-      "rawPriceMarket": "۱۵,۸۰۰,۰۰۰,۰۰۰",
+      "rawPriceMarket": "۱۵,۷۸۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۱۰,۳۲۹,۰۰۰,۰۰۰"
     }
   ]
