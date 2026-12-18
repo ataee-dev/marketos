@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T12:16:01.011Z",
-  "updatedTehran": "۱۴۰۵/۹/۲۷, ۱۲:۱۶:۰۱",
+  "updated": "2026-12-18T21:43:30.714Z",
+  "updatedTehran": "۱۴۰۵/۹/۲۷, ۲۱:۴۳:۳۰",
   "source": "iranjib.ir",
   "currency": "rial",
   "stats": {
@@ -24,7 +24,7 @@
       "withUrl": 64,
       "success": true,
       "error": null,
-      "duration": 1.8
+      "duration": 1.5
     },
     {
       "key": "imported",
@@ -36,7 +36,7 @@
       "withUrl": 1,
       "success": true,
       "error": null,
-      "duration": 1.8
+      "duration": 1.4
     }
   ],
   "categories": [
