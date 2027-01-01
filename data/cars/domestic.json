@@ -2,9 +2,9 @@
   "group": "domestic",
   "label": "خودروهای داخلی",
   "url": "https://www.iranjib.ir/showgroup/45/",
-  "updated": "2026-12-31T23:17:47.171Z",
-  "updatedTehran": "۱۴۰۵/۱۰/۱۰, ۲۳:۱۷:۴۷",
-  "count": 104,
+  "updated": "2027-01-01T14:44:25.784Z",
+  "updatedTehran": "۱۴۰۵/۱۰/۱۱, ۱۴:۴۴:۲۵",
+  "count": 100,
   "withUrl": 72,
   "error": null,
   "items": [
@@ -471,20 +471,6 @@
       "rawPriceFactory": "۱,۶۸۸,۰۰۰,۰۰۰"
     },
     {
-      "id": "اطلس-اتوماتیک",
-      "name": "اطلس اتوماتیک",
-      "category": "سایپا",
-      "group": "domestic",
-      "url": "https://www.iranjib.ir/shownews/150883/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%A7%D8%B7%D9%84%D8%B3-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/",
-      "priceMarket": null,
-      "priceFactory": null,
-      "change": 0,
-      "changePercent": 0,
-      "status": "unavailable",
-      "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "توقف تولید"
-    },
-    {
       "id": "ساینا-S",
       "name": "ساینا S",
       "category": "سایپا",
@@ -709,20 +695,6 @@
       "rawPriceFactory": "۲,۷۴۶,۰۰۰,۰۰۰"
     },
     {
-      "id": "چانگان-EADO-برقی",
-      "name": "چانگان EADO برقی",
-      "category": "سایپا",
-      "group": "domestic",
-      "url": null,
-      "priceMarket": 47500000000,
-      "priceFactory": null,
-      "change": 0,
-      "changePercent": 0,
-      "status": "not-selling",
-      "rawPriceMarket": "۴,۷۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
-    },
-    {
       "id": "چانگان-CS35-مونتاژ",
       "name": "چانگان CS35 (مونتاژ)",
       "category": "سایپا",
@@ -923,7 +895,7 @@
       "name": "فونیکس FX",
       "category": "مدیران خودرو",
       "group": "domestic",
-      "url": null,
+      "url": "https://www.iranjib.ir/shownews/151535/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%88-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%81%D9%88%D9%86%DB%8C%DA%A9%D8%B3-FX/",
       "priceMarket": 87500000000,
       "priceFactory": 51750000000,
       "change": 0,
@@ -1043,20 +1015,6 @@
       "status": "available",
       "rawPriceMarket": "۵,۵۰۰,۰۰۰,۰۰۰",
       "rawPriceFactory": "۳,۱۴۱,۰۰۰,۰۰۰"
-    },
-    {
-      "id": "جک-SR6",
-      "name": "جک SR6",
-      "category": "کرمان موتور",
-      "group": "domestic",
-      "url": null,
-      "priceMarket": 43000000000,
-      "priceFactory": null,
-      "change": 0,
-      "changePercent": 0,
-      "status": "unavailable",
-      "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "۴,۳۰۰,۰۰۰,۰۰۰"
     },
     {
       "id": "کی-ام-سی-ایگل",
@@ -1323,20 +1281,6 @@
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
       "rawPriceFactory": "۱۲,۹۸۰,۰۰۰,۰۰۰"
-    },
-    {
-      "id": "لیپ-موتور-T03",
-      "name": "لیپ موتور T03",
-      "category": "سایر شرکت ها",
-      "group": "domestic",
-      "url": null,
-      "priceMarket": null,
-      "priceFactory": null,
-      "change": 0,
-      "changePercent": 0,
-      "status": "not-selling",
-      "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
     },
     {
       "id": "تیگارد-X35",
