@@ -2,11 +2,11 @@
   "group": "imported",
   "label": "خودروهای وارداتی",
   "url": "https://www.iranjib.ir/showgroup/46/",
-  "updated": "2027-01-01T23:24:28.719Z",
-  "updatedTehran": "۱۴۰۵/۱۰/۱۱, ۲۳:۲۴:۲۸",
+  "updated": "2027-01-02T13:18:06.101Z",
+  "updatedTehran": "۱۴۰۵/۱۰/۱۲, ۱۳:۱۸:۰۶",
   "count": 137,
   "withUrl": 1,
-  "error": null,
+  "error": "fetch failed",
   "items": [
     {
       "id": "لکسوس-LX600",
@@ -20,7 +20,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰۰,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱۰,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۱۰,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "لکسوس-LX700",
@@ -34,7 +35,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰۵,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "فوررانر-لیمیتد",
@@ -48,7 +50,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵۳,۲۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲۷,۷۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۷,۷۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "فوررانر-پلاتینیوم",
@@ -62,7 +65,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲۹,۲۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۹,۲۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "لندکروز-GXR-40",
@@ -76,7 +80,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۶۶,۴۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳۷,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳۷,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "لندکروز-VXR",
@@ -90,7 +95,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷۹,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۵۷,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۵۷,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "پرادو",
@@ -104,7 +110,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۵۲,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲۷,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۷,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "یاریس",
@@ -118,7 +125,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۵,۲۵۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۵,۲۵۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "کرولا-الیت-2026",
@@ -132,7 +140,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۹۵۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۹۵۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "کرولا-کراس-2026-نیوفیس",
@@ -146,7 +155,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۷۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۰,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۰,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "BZ3",
@@ -160,7 +170,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۰,۷۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "BZ4",
@@ -174,7 +185,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "BZ4-MAX",
@@ -188,7 +200,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "Bz5",
@@ -202,7 +215,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۱۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۱۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "کمری-20-چین",
@@ -216,7 +230,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۴,۷۳۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "کمری-25-چین",
@@ -230,7 +245,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۲,۵۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۲,۵۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "کمری-LE-ژاپن",
@@ -244,7 +260,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۹,۲۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "کمری-لومیر",
@@ -258,7 +275,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۶,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "رافور-2ٌWD-بیسیک",
@@ -272,7 +290,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۳,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "رافور-25-چین",
@@ -286,7 +305,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۱,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "رافور-25-ژاپن",
@@ -300,7 +320,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۴,۱۶۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "رافور-25-ژاپن-2026",
@@ -314,7 +335,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۹,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "وایلندر-4ٌWD",
@@ -328,7 +350,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۶,۱۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "فرانتلندر",
@@ -342,7 +365,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۳۷۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱,۳۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۱,۳۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "CHR",
@@ -356,7 +380,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۹,۱۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "ونزا-لاکچری",
@@ -370,7 +395,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۷,۱۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "ونزا-پریمیوم",
@@ -384,7 +410,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "هایلندر",
@@ -398,7 +425,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۹,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "هایلندر-فول",
@@ -412,7 +440,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳۰,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "آزرا-2026",
@@ -426,7 +455,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳۳,۷۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "سوناتا-2025",
@@ -440,7 +470,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "۱۴,۱۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۴,۱۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سوناتا-2025-پاناروما",
@@ -454,7 +485,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۱۵,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "به زودی"
+      "rawPriceFactory": "به زودی",
+      "stale": true
     },
     {
       "id": "سوناتا-2026-پاناروما",
@@ -468,7 +500,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۱۵,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "به زودی"
+      "rawPriceFactory": "به زودی",
+      "stale": true
     },
     {
       "id": "النترا-الیت",
@@ -482,7 +515,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۸,۶۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۷۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۷۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "توسان-L-2025",
@@ -496,7 +530,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۴,۱۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۴,۱۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "توسان-N-Line",
@@ -510,7 +545,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۷۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۴,۲۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۴,۲۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سانتافه-2025",
@@ -524,7 +560,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۷,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۶,۵۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۶,۵۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "پالیسید",
@@ -538,7 +575,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳۹,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳۵,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳۵,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "کونا",
@@ -552,7 +590,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۳,۵۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۳,۵۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "S90",
@@ -566,7 +605,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۸,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲۷,۹۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۷,۹۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "XC70",
@@ -580,7 +620,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۵,۶۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲۳,۶۳۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۳,۶۳۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "EX30",
@@ -594,7 +635,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۶۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "I3",
@@ -608,7 +650,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۲,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "IX1",
@@ -622,7 +665,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۹,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "IX3",
@@ -636,7 +680,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "225",
@@ -650,7 +695,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۶۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "325",
@@ -664,7 +710,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "530I",
@@ -678,7 +725,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴۵,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "735I",
@@ -692,7 +740,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷۵,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "X2",
@@ -706,7 +755,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۴,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "X3",
@@ -720,7 +770,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۵,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "GLB",
@@ -734,7 +785,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۷,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "A180",
@@ -748,7 +800,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "A200",
@@ -762,7 +815,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۱۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "C200",
@@ -776,7 +830,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۵,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "E200",
@@ -790,7 +845,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "EQA",
@@ -804,7 +860,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۶,۲۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۶,۲۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "EQB",
@@ -818,7 +875,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "EQE",
@@ -832,7 +890,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۳,۷۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۳,۷۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "یونی-زد",
@@ -846,7 +905,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "۳,۹۸۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۹۸۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "یونی-تی",
@@ -860,7 +920,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۵۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱,۱۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۱,۱۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "آرکانا",
@@ -874,7 +935,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "کولیوس",
@@ -888,7 +950,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "پیکانتو",
@@ -902,7 +965,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "به زودی",
-      "rawPriceFactory": "۵,۹۰۸,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۵,۹۰۸,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "اسپورتیج-کوشا",
@@ -916,7 +980,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۴۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱,۷۳۱,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۱,۷۳۱,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "اسپورتیج-هرمس",
@@ -930,7 +995,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۲۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۲۲۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۲۲۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "اپتیما-توربو-K5",
@@ -944,7 +1010,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۱۷۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۱,۳۵۵,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۱,۳۵۵,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "اپتیما-توربو-K5-هرمس",
@@ -958,7 +1025,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "سورنتو-35",
@@ -972,7 +1040,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "به زودی",
-      "rawPriceFactory": "۲۳,۱۵۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۳,۱۵۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سورنتو-هیبرید",
@@ -986,7 +1055,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "به زودی",
-      "rawPriceFactory": "۱۳,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۳,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "مزدا-EZ60",
@@ -1000,7 +1070,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۵۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۸۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۸۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "مزدا-EZ6",
@@ -1014,7 +1085,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۷,۵۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۸,۶۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۸,۶۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "مزدا3",
@@ -1028,7 +1100,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۳,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "مزدا-CX-30",
@@ -1042,7 +1115,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۰,۶۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۰,۶۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "مزدا-CX-50",
@@ -1056,7 +1130,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۴,۸۵۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۴,۸۵۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سیاز-2025",
@@ -1070,7 +1145,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۶,۵۸۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "بالنو-2025",
@@ -1084,7 +1160,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "ویتارا-2WD",
@@ -1098,7 +1175,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "ویتارا-هیبرید",
@@ -1112,7 +1190,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "فرانکس-هیبرید",
@@ -1126,7 +1205,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "جیمنی-دستی-3-در",
@@ -1140,7 +1220,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "جیمنی-اتوماتیک-3-در",
@@ -1154,7 +1235,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "۳,۹۶۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۹۶۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "جیمنی-5-در",
@@ -1168,7 +1250,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "۴,۶۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۴,۶۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سیویک",
@@ -1182,7 +1265,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۱,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۹,۳۲۵,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۹,۳۲۵,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "وزل-2025",
@@ -1196,7 +1280,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۰,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "سیتی",
@@ -1210,7 +1295,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "HR-V",
@@ -1224,7 +1310,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "۹,۲۳۲,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۹,۲۳۲,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "E-NS1",
@@ -1238,7 +1325,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "CR-V",
@@ -1252,7 +1340,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "ZR-V",
@@ -1266,7 +1355,8 @@
       "changePercent": 0,
       "status": "unavailable",
       "rawPriceMarket": "ناموجود",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "آکورد",
@@ -1280,7 +1370,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "۹,۹۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۹,۹۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "گلف-پرو",
@@ -1294,7 +1385,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "به زودی",
-      "rawPriceFactory": "۹,۶۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۹,۶۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ID4-پیور",
@@ -1308,7 +1400,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۲۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۴,۵۹۵,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۴,۵۹۵,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ID4-پیور-پلاس",
@@ -1322,7 +1415,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۰۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۴,۵۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۴,۵۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "تی-راک-2025",
@@ -1336,7 +1430,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۳,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "آیدی-یونیکس-پیور",
@@ -1350,7 +1445,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۰,۲۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۰,۲۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "آیدی-یونیکس-اولترا",
@@ -1364,7 +1460,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۵,۴۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "تیگوان-2025",
@@ -1378,7 +1475,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "تایرون",
@@ -1392,7 +1490,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۱۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۳,۳۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۳,۳۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "تیانا",
@@ -1406,7 +1505,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۴,۸۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۴,۸۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سیلفی-آمیتیس",
@@ -1420,7 +1520,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۷۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۵,۷۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۵,۷۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سیلفی-اینجوی-ادیشن",
@@ -1434,7 +1535,8 @@
       "changePercent": 0,
       "status": "coming-soon",
       "rawPriceMarket": "۹,۲۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "به زودی"
+      "rawPriceFactory": "به زودی",
+      "stale": true
     },
     {
       "id": "قشقایی-آنر",
@@ -1448,7 +1550,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۰,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۷,۵۸۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۷,۵۸۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "کیکس",
@@ -1462,7 +1565,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۴,۰۹۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳,۴۵۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۴۵۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ترا",
@@ -1476,7 +1580,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۴,۸۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳,۹۸۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۹۸۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "آلتیما",
@@ -1490,7 +1595,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۴۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۶,۶۸۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۶,۶۸۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ایکس_تریل",
@@ -1504,7 +1610,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۷۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "پاترول-2026",
@@ -1518,7 +1625,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷۲,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۴۲,۰۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۴۲,۰۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "پاترول-نیسمو-2026",
@@ -1532,7 +1640,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۹۶,۸۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "تانک-300",
@@ -1546,7 +1655,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۶,۲۹۵,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۶,۲۹۵,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "تانک-500",
@@ -1560,7 +1670,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۳,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۰,۹۸۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۰,۹۸۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "تانک-700",
@@ -1574,7 +1685,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۳۱,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۲۶,۵۰۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲۶,۵۰۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "اوتلندر-L-LINE",
@@ -1588,7 +1700,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "اوتلندر-M-LINE",
@@ -1602,7 +1715,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "اوتلندر-H-LINE-2026",
@@ -1616,7 +1730,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۲۴,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "اکلیپس-کراس",
@@ -1630,7 +1745,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۳,۴۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۳,۴۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ام-جی-4",
@@ -1644,7 +1760,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۳۵۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳,۶۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۶۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ام-جی-5",
@@ -1658,7 +1775,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "۲,۵۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۲,۵۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "ام-جی-GT",
@@ -1672,7 +1790,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۶,۷۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۳,۸۹۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۳,۸۹۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "GS3",
@@ -1686,7 +1805,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "امکو-هیبرید",
@@ -1700,7 +1820,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۹,۶۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "امپو",
@@ -1714,7 +1835,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۸,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "امپو-هیبریدی",
@@ -1728,7 +1850,8 @@
       "changePercent": 0,
       "status": "not-selling",
       "rawPriceMarket": "۱۰,۲۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "توقف فروش"
+      "rawPriceFactory": "توقف فروش",
+      "stale": true
     },
     {
       "id": "GS9",
@@ -1742,7 +1865,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۳,۳۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۰,۴۰۶,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۰,۴۰۶,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "A3L",
@@ -1756,7 +1880,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "Q4",
@@ -1770,7 +1895,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۶,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۲,۶۸۰,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۲,۶۸۰,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "Q5-تیپ-1",
@@ -1784,7 +1910,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "Q5-تیپ-2",
@@ -1798,7 +1925,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "Q5-تیپ-3",
@@ -1812,7 +1940,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "---",
-      "rawPriceFactory": "----"
+      "rawPriceFactory": "----",
+      "stale": true
     },
     {
       "id": "Q5-تیپ-4",
@@ -1826,7 +1955,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۸,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۶,۶۷۶,۷۰۰,۰۰۰"
+      "rawPriceFactory": "۶,۶۷۶,۷۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "دیسترویر",
@@ -1840,7 +1970,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۸,۲۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "چین-پلاس",
@@ -1854,7 +1985,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۷,۵۹۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "چین-L",
@@ -1868,7 +2000,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۲,۷۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "سی-لاین-05",
@@ -1882,7 +2015,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۱,۵۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "سی-لاین-06",
@@ -1896,7 +2030,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۷,۹۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۹,۳۵۱,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۹,۳۵۱,۰۰۰,۰۰۰",
+      "stale": true
     },
     {
       "id": "سی-لاین-07",
@@ -1910,7 +2045,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۲۲,۰۰۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "---"
+      "rawPriceFactory": "---",
+      "stale": true
     },
     {
       "id": "سانگ-پلاس-چشم-خدا",
@@ -1924,7 +2060,8 @@
       "changePercent": 0,
       "status": "available",
       "rawPriceMarket": "۱۵,۵۸۰,۰۰۰,۰۰۰",
-      "rawPriceFactory": "۱۰,۳۲۹,۰۰۰,۰۰۰"
+      "rawPriceFactory": "۱۰,۳۲۹,۰۰۰,۰۰۰",
+      "stale": true
     }
   ]
 }
